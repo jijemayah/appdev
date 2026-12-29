@@ -1,4 +1,4 @@
-"""The opening, the name form, the endings and the credits."""
+"""The opening, the name form and the endings."""
 
 import pygame
 
@@ -117,13 +117,14 @@ class EndingScene(Scene):
         self.typer = ui.Typer(self.data["text"][self.index], 540, 4, speed)
 
     def update(self, dt, inp):
+        from .menus import TitleScene
         self.time += dt
         self.age += dt
         if self.app.busy:
             return
         if self.card:
             if self.age > 1 and "confirm" in inp:
-                self.app.transition(lambda: self.app.replace_all(CreditsScene(self.app, self.blank)))
+                self.app.transition(lambda: self.app.replace_all(TitleScene(self.app)))
             return
         if self.typer.update(dt) and not self.blank:
             self.app.audio.play("voice0")
@@ -151,42 +152,3 @@ class EndingScene(Scene):
         surface.blit(picture, (80, 14))
         self.typer.draw(surface, (320, 268), ink, center=True)
         ui.text(surface, "Z  Next", (ui.W - 70, ui.H - 20), (170, 164, 170) if self.blank else (110, 100, 136))
-
-
-CREDITS = [
-    ("Pahina 404", ui.GOLD), ("", None),
-    ("Story, design and direction", ui.MUTED), ("JJ (jijemayah)", ui.CREAM), ("", None),
-    ("Written, drawn, scored and programmed with", ui.MUTED), ("an AI coding assistant", ui.CREAM), ("", None),
-    ("Furniture tiles", ui.MUTED), ("Kenney (www.kenney.nl), CC0", ui.CREAM),
-    ("Roguelike pack made with help from Lynn Evers", ui.CREAM), ("", None),
-    ("Fonts", ui.MUTED), ("VT323 by Peter Hull, SIL OFL", ui.CREAM),
-    ("Pixelify Sans by Stefie Justprince, SIL OFL", ui.CREAM), ("", None),
-    ("Made with", ui.MUTED), ("Python, pygame-ce, pytmx and Tiled maps", ui.CREAM), ("", None),
-    ("Pamantasan ng Malulupit is a fictional university.", ui.MUTED),
-    ("Any resemblance to a real school is a coincidence.", ui.MUTED), ("", None),
-    ("If someone you know has gone quiet,", ui.CREAM), ("ask them how they are. Then ask again.", ui.CREAM),
-    ("", None), ("Salamat. You read to the end.", ui.GOLD),
-]
-
-
-class CreditsScene(Scene):
-    def __init__(self, app, blank=False):
-        self.app, self.blank, self.y = app, blank, float(ui.H)
-        if not blank:
-            app.audio.music("title")
-
-    def update(self, dt, inp):
-        from .menus import TitleScene
-        if self.app.busy:
-            return
-        self.y -= dt * (110 if "confirm" in inp.held else 34)
-        if "cancel" in inp or "pause" in inp or self.y < -20 * len(CREDITS) - 40:
-            self.app.transition(lambda: self.app.replace_all(TitleScene(self.app)))
-
-    def draw(self, surface):
-        surface.fill((240, 236, 230) if self.blank else (10, 8, 18))
-        for i, (line, color) in enumerate(CREDITS):
-            y = self.y + i * 20
-            if line and -20 < y < ui.H:
-                ui.text(surface, line, (320, y), (170, 164, 170) if self.blank else color, center=True)
-        ui.text(surface, "Hold Z  Faster     X  Skip", (ui.W - 200, ui.H - 20), (120, 112, 140))

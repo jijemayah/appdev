@@ -1,8 +1,5 @@
 # Credits
 
-**Pahina 404** by JJ ([jijemayah](https://github.com/jijemayah)).
-Story, design and direction by JJ. Code, writing, art, music and sound made with an AI coding assistant.
-
 ## Other people's work used in this game
 
 | What | Where in the project | Creator | License | Link |

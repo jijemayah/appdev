@@ -12,7 +12,7 @@ from pahina.game.app import App, Input
 from pahina.game.dialogue import DialogueScene, ReaderScene
 from pahina.game.menus import TitleScene
 from pahina.game.puzzle_scene import PuzzleScene
-from pahina.game.story_scenes import CreditsScene, EndingScene, IntroScene, NameScene
+from pahina.game.story_scenes import EndingScene, IntroScene, NameScene
 from pahina.game.world import STEP, WorldScene
 from pahina.script import check
 
@@ -113,8 +113,6 @@ class Bot:
         if isinstance(top, EndingScene):
             self.ending, self.final_state = top.ending, top.state
             return self.frame("confirm")
-        if isinstance(top, CreditsScene):
-            return self.frame("cancel")
         if isinstance(top, WorldScene):
             return self.explore(top)
         raise Stuck(f"unknown scene {top}")
