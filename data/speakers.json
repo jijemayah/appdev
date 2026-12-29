@@ -1,0 +1,16 @@
+{
+  "": {"name": "", "voice": 0},
+  "ngat": {"name": "Ngat", "voice": 6},
+  "ngatbig": {"name": "NGAT", "voice": 1},
+  "tala": {"name": "Tala", "voice": 5},
+  "jj": {"name": "JJ", "voice": 3},
+  "enzo": {"name": "Enzo", "voice": 2},
+  "anjela": {"name": "Anjela", "voice": 5},
+  "juan": {"name": "Juan", "voice": 3},
+  "angelo": {"name": "Angelo", "voice": 2},
+  "hairodin": {"name": "Hairodin", "voice": 2},
+  "bing": {"name": "Ate Bing", "voice": 4},
+  "isko": {"name": "Mang Isko", "voice": 1},
+  "ramil": {"name": "Sir Ramil", "voice": 1},
+  "dalisay": {"name": "Ma'am Dalisay", "voice": 4}
+}

@@ -1,0 +1,173 @@
+{
+  "juan": [
+    {"if": "ch2_done", "then": [
+      {"if": "not bug_class", "then": [
+        ["juan:happy", "May bugtong ako! I made it myself. I wrote it slowly. Try mo."],
+        {"puzzle": "bug_class"},
+        ["juan:happy", "Pambura! Tama! I was so scared you'd get it in one second. But also happy."],
+        {"end": true}
+      ]},
+      {"if": "ch4_done", "then": [
+        ["juan:sad", "Nabalitaan ko 'yong letter. She helped me every Tuesday, and I never asked how her Mondays were."],
+        {"end": true}
+      ]},
+      ["juan", "One finger, one line, walang madalian. I passed po, by the way. Did I say that already? I passed."],
+      {"end": true}
+    ]},
+    {"if": "not c2_juan", "then": [
+      ["juan:sad", "Ay. Hello po. Juan. Sorry, I'm just... looking at this zero. Ang bilog niya."],
+      ["juan:sad", "I studied, promise. I answered everything. All ten! Pero sabi, 'did not follow instructions'."],
+      {"choice": [
+        {"text": "\"No. You missed a line. A line can be fixed.\"", "kind": "honest", "then": [
+          ["juan", "...A line. Okay. A line is small. Kaya ko ang isang linya."]
+        ]},
+        {"text": "\"Maybe the teacher added it up wrong?\"", "kind": "mistake", "then": [
+          ["juan", "Hala, I don't think so po. He uses two calculators. But thank you for being on my side."]
+        ]},
+        {"text": "\"It says zero. That means you can't read.\"", "kind": "twist", "then": [
+          ["juan:sad", "...Ah. Okay po. Akala ko rin."],
+          ["ngat:sad", "The paper does not say that, {name}. It says he answered too many. You know that."]
+        ]}
+      ], "id": "t2_zero", "ask": ["juan:sad", "Mahina ba talaga ako? Be honest po."]},
+      {"clue": "c2_juan"},
+      ["juan", "The quiz is on my desk, second row. You can look. Hindi ko na kayang tingnan."],
+      {"end": true}
+    ]},
+    {"if": "not c2_p1", "then": [
+      ["juan", "The quiz is on my desk po, second row. The instructions are at the top. I think. I started from the middle."],
+      {"end": true}
+    ]},
+    {"if": "not c2_board", "then": [
+      ["juan:shock", "Even numbers LANG? So I answered five extra questions for FREE?"],
+      ["juan", "Wait, may removal exam daw. Is it on the board? Baka mamali na naman ako ng basa. Please check it with me."],
+      {"end": true}
+    ]},
+    {"if": "not c2_p2", "then": [
+      ["juan:shock", "Three o'clock. Room 204. Not 240. Last time I waited in 240 for an hour. Closet pala 'yon. The mop was very kind."],
+      ["ngat", "Ask him what happens when a quiz starts. Not what he did wrong. What HAPPENS."],
+      ["juan", "What happens? ...No one has asked me that. Sige."],
+      {"clue": "c2_habit"},
+      {"puzzle": "c2_p2"},
+      ["juan", "Yeah. That's it. It's not that I can't. It's that I can hear everyone else finishing."],
+      ["juan", "Someone used to help me with that. She had a box of cards. Baka nasa likod pa, on the shelf."],
+      {"end": true}
+    ]},
+    {"if": "not c2_p3", "then": [
+      ["juan", "The card box is at the back, sa may shelf. It has a star on the lid."],
+      {"end": true}
+    ]},
+    {"if": "not c2_tala", "then": [
+      ["juan", "You found them! 'One finger, one line, walang madalian.' That's her. That's exactly how she said it."],
+      ["juan:sad", "Her name was... teka. It was short. Why can't I... every Tuesday, for a whole year. Paano ko nakalimutan?"],
+      ["ngat", "T... T-A..."],
+      ["juan:shock", "Tala. TALA. Her name is Tala!"],
+      {"fx": "shake"},
+      {"fx": "sfx", "name": "flicker"},
+      ["", "The lights flicker. For one second there is a seventh chair in the front row, and someone in it."],
+      {"clue": "c2_tala"},
+      ["ngat:sad", "My stomach hurts. I think I had something with a T in it. A long time ago."],
+      ["juan", "Sir Ramil is at his table. He thinks I didn't study. Can you... come with me po?"],
+      {"end": true}
+    ]},
+    ["juan", "I'm right behind you po. Sir Ramil looks strict, but he waters the plants."]
+  ],
+
+  "quiz_desk": [
+    {"if": "not c2_juan", "then": [
+      ["", "Someone's quiz, face down. It is polite to ask first."],
+      {"end": true}
+    ]},
+    {"read": "quiz_sheet"},
+    {"if": "not c2_p1", "then": [
+      ["ngat", "Four instructions, four lines. Juan jumped over one of them. Which one tripped him?"],
+      {"puzzle": "c2_p1"},
+      ["ngat:happy", "Item 2, item 4, item 6... I ate the odd ones once. They tasted odd. That is the joke."],
+      ["ngat", "Let us tell Juan. Then we check the blackboard, because he will not want to do it alone."]
+    ]}
+  ],
+
+  "blackboard": [
+    {"if": "not c2_p1", "then": [
+      ["", "Today's date, three equations and a very good drawing of a carabao. There is a schedule, too. Juan's quiz comes first, though."],
+      {"end": true}
+    ]},
+    {"read": "blackboard"},
+    {"if": "not c2_p2", "then": [["ngat", "204. Not 240. Numbers do that. They swap seats when no one is looking."]]}
+  ],
+
+  "card_box": [
+    {"if": "not c2_p2", "then": [
+      ["", "A dusty box with a star drawn on the lid. You will need a reason to open it."],
+      {"end": true}
+    ]},
+    {"read": "tutor_cards"},
+    {"if": "not c2_p3", "then": [
+      ["ngat", "Signed T.! The same T.! Her handwriting leans forward, like it is listening."],
+      {"puzzle": "c2_p3"},
+      ["ngat", "'He is careful, but in a hurry.' She read him all the way to the end. Go show Juan."]
+    ]}
+  ],
+
+  "ramil": [
+    {"if": "ch2_done", "then": [
+      ["ramil", "I have added a fifth instruction to my quizzes: 'Take your time. I am not going anywhere.'"],
+      {"if": "ch4_done", "then": [["ramil", "Tala tutored half my class. I signed her clearance without asking why she had stopped. I read forms for a living, {name}. Imagine."]]},
+      {"end": true}
+    ]},
+    {"if": "not c2_tala", "then": [
+      ["ramil", "Yes? If it is about the quiz, everything is in the instructions."],
+      {"end": true}
+    ]},
+    ["ramil", "Juan. And a new face. If this is about the zero, my answer is in the remarks."],
+    ["juan:sad", "Sir, I... opo. Sorry po. Never mind po..."],
+    ["ngat", "He is folding. Quick, {name}. Show Sir Ramil the lines. Gently. He is a reader too, just an exhausted one."],
+    {"puzzle": "c2_conf"},
+    ["ramil:sad", "...They laughed. I remember that. I thought it was a good joke. I did not check who it landed on."],
+    {"choice": [
+      {"text": "\"He was scared to ask. It wasn't laziness.\"", "kind": "honest", "then": [
+        ["ramil", "Scared. Of a question. In MY class. Then I have an exam to retake as well."],
+        ["juan:shock", "Sir? Does that mean..."]
+      ]},
+      {"text": "\"He wants the instructions to be longer?\"", "kind": "mistake", "then": [
+        ["ramil", "Longer? In twenty years, no student has ever wanted that. But clearer, yes. I can do clearer."]
+      ]},
+      {"text": "\"He said your class is a waste of time.\"", "kind": "twist", "then": [
+        ["juan:shock", "Hindi po! Sir, hindi ko po sinabi 'yan!"],
+        ["ramil", "...I will ask him myself. That is what I should have done in the first place."],
+        ["ngat:sad", "You had the right line in your hand, {name}. And you folded it into something else."]
+      ]}
+    ], "id": "t2_ramil", "ask": ["ramil", "You heard him out. What has he been trying to tell me?"]},
+    ["ramil", "Juan. Removal exam. Room 204. Read it at your own speed. I will wait until you put your ballpen down."],
+    ["", "Juan reads with one finger. One line at a time. Page two takes him eleven minutes. No one flips anything."],
+    ["juan:happy", "Ten over ten?! I mean, FIVE over five! Evens lang!"],
+    ["juan:happy", "{name}, here. My lucky ballpen. She gave it to me. It only crosses out things that aren't true."],
+    {"item": "ballpen"},
+    {"set": "ch2_done"},
+    {"fx": "sfx", "name": "chapter"},
+    ["ngat", "The Student Council door just clicked. I also heard the word 'library'. And the word 'storage'. In the same sentence."]
+  ],
+
+  "class_shelf": [
+    {"if": "library_card", "then": [
+      {"read": "class_book"}
+    ], "else": [
+      ["", "A marked shelf: 'OPTIONAL BOOKS. Library card, please.' There is a small scanner that looks hopeful."],
+      ["ngat", "Hairodin in the hallway might have a card. He looks like a person who owns a card."]
+    ]}
+  ],
+  "page_2": [
+    ["", "Behind the last cabinet, a page is folded into a tiny paper chair."],
+    {"fx": "sfx", "name": "page"},
+    {"page": "page_2"},
+    ["ngat", "'I wanted to say it back.' You can do that, you know. You can just say it back. Bakit walang nagsasabi sa kanya?"]
+  ],
+  "closet": [
+    ["", "ROOM 240. It is a closet. There is a mop inside. Someone left it a chair and a thank-you note."]
+  ],
+  "class_desk": [
+    ["", "Carved into the desk: 'hu u?' Below it, in different handwriting: 'Someone who sat here. Ikaw?'"]
+  ],
+  "class_globe": [
+    ["", "A globe. Someone has put a star sticker over Manila and written 'you are here, kaya 'yan'."]
+  ]
+}

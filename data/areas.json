@@ -1,0 +1,18 @@
+{
+  "hall": {"name": "Main Hallway", "lv": 1, "needs": "", "music": "hall"},
+  "canteen": {"name": "Canteen", "lv": 1, "needs": "pro_done", "music": "canteen",
+    "sign": "CANTEEN. Mainit ang sabaw, mas mainit ang tsismis.",
+    "wait": "Something on the floor is still waiting to be read."},
+  "classrooms": {"name": "Classrooms", "lv": 3, "needs": "ch1_done", "music": "classrooms",
+    "sign": "CLASSROOMS 201 to 204. Please read this sign before entering.",
+    "wait": "JJ and Enzo still need you in the canteen."},
+  "council": {"name": "Student Council", "lv": 5, "needs": "ch2_done", "music": "council",
+    "sign": "STUDENT COUNCIL. Meeting in progress. Fine print is available inside.",
+    "wait": "Juan still needs you in the classrooms."},
+  "faculty": {"name": "Faculty Room", "lv": 6, "needs": "ch3_done", "music": "faculty",
+    "sign": "FACULTY ROOM. Kumatok muna. We promise to look up.",
+    "wait": "The Student Council meeting is not over yet."},
+  "library": {"name": "Library Archives", "lv": 8, "needs": "ch4_done", "music": "library",
+    "sign": "LIBRARY ARCHIVES. The door was never locked. It was only never opened.",
+    "wait": "There is still a letter in the Faculty Room."}
+}

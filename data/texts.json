@@ -1,0 +1,184 @@
+{
+  "torn_page": {
+    "title": "A torn journal page", "required": true, "clue": "pro_page",
+    "lines": [
+      "To whoever finds this:",
+      "The Reading Club still meets every Friday, kahit ako na lang.",
+      "I leave the door open, para kung may dumating, hindi na kakatok.",
+      "Some days I ____. I wrote it here so I would not have to say it twice.",
+      "Please read until the end. - T."
+    ]
+  },
+  "club_notice": {
+    "title": "Notice on the bulletin board", "required": true, "clue": "pro_notice",
+    "lines": [
+      "READING CLUB - STATUS: INACTIVE",
+      "Reason: no members present during the last inspection.",
+      "Remarks: One student was present. She was setting up chairs.",
+      "Signed: ____ (No one signed this.)"
+    ]
+  },
+  "hall_poster": {
+    "title": "A poster behind another poster", "lv": 4, "clue": "hall_poster", "long": true,
+    "lines": [
+      "READING CLUB! Every Friday, library, by the big window.",
+      "Bring any book. Bring a text message you do not understand.",
+      "Bring a letter you are afraid to open. We will read it with you.",
+      "Our only rule: read to the end. Then ask how the writer is.",
+      "Libre ang kape. Libre rin ang tanong."
+    ]
+  },
+
+  "group_chat": {
+    "title": "Group chat: BSIT 2-A FOOD BOOTH", "required": true, "clue": "c1_chat",
+    "lines": [
+      "JJ: Guys, huwag muna tayong bumili ng ingredients.",
+      "JJ: Hindi pa approved ang budget. Bukas pa ang pirma.",
+      "Enzo: huwag bumili?? so cancelled na pala ang booth ko",
+      "Enzo: sana sinabi mo nang mas maaga",
+      "JJ: ha??",
+      "** Enzo left the group **"
+    ]
+  },
+  "canteen_poster": {
+    "title": "Rules of the Canteen", "lv": 2, "clue": "canteen_poster",
+    "lines": [
+      "Rule 1: Fall in line. Rule 2: The line is where the food is.",
+      "Rule 5: Do not name the canteen cat. (Too late. Her name is Extra Rice.)",
+      "Rule 7: Kung may kaaway ka, kumain muna. Then read the message again.",
+      "Rule 8: Bring back the tray."
+    ]
+  },
+
+  "quiz_sheet": {
+    "title": "Quiz 4: General Instructions", "required": true, "clue": "c2_sheet",
+    "lines": [
+      "1. Read all the items before you answer.",
+      "2. Answer only the even-numbered items.",
+      "3. Write your reason, not just the letter.",
+      "4. If something is unclear, ask. Walang minus ang pagtatanong."
+    ]
+  },
+  "blackboard": {
+    "title": "The blackboard", "required": true, "clue": "c2_board",
+    "lines": [
+      "REMOVAL EXAM - today, 3:00 PM",
+      "Room 204, hindi 240. (Walang Room 240. Closet po 'yon.)",
+      "Bring: ballpen, ID, and a calm heart.",
+      "- Sir Ramil"
+    ]
+  },
+  "tutor_cards": {
+    "title": "A box of old index cards", "required": true, "clue": "c2_cards",
+    "lines": [
+      "JUAN - every Tuesday, 4 PM, by the big window.",
+      "Use the one-finger method: one finger, one line, walang madalian.",
+      "He is not slow. He is careful, but in a hurry.",
+      "Next goal: teach him that asking is also reading.",
+      "- T., Reading Club"
+    ]
+  },
+  "class_book": {
+    "title": "Book: How to Read a Recipe", "clue": "class_book", "long": true,
+    "lines": [
+      "Chapter 1. My lola never measured anything, but she read everything twice.",
+      "'Add salt,' says line 3. 'Not yet,' says line 4. Read line 4.",
+      "A recipe read halfway is just a list of groceries.",
+      "A person read halfway is just a list of guesses.",
+      "Chapter 2. Sinigang."
+    ]
+  },
+
+  "library_plan": {
+    "title": "PROJECT: LIBRARY REFRESH!", "required": true, "clue": "c3_plan",
+    "lines": [
+      "1. The Refresh will make the library cleaner, brighter and more open!",
+      "2. All students are invited to support the Refresh by signing page 1.",
+      "3. Old books will be 'relocated for their safety'. (No return date.)",
+      "4. *After the Refresh, the space will store monobloc chairs and tarpaulins.",
+      "5. *Reading areas will be provided when space permits.",
+      "6. *A signature on page 1 means 'received a copy', not 'agreed'."
+    ]
+  },
+  "council_poster": {
+    "title": "Minutes of a very old meeting", "lv": 6, "clue": "council_poster", "long": true,
+    "lines": [
+      "Present: 11. Awake: 4.",
+      "Item 9: A student, T., asked for six chairs for the Reading Club.",
+      "She explained for five minutes. The council replied in the chat: 'seen'.",
+      "Item 10: The council approved forty chairs for the stage.",
+      "Item 11: Snacks."
+    ]
+  },
+
+  "logbook": {
+    "title": "Faculty Room logbook", "required": true, "clue": "c4_log",
+    "lines": [
+      "March 3 - Tala, Reading Club. Asked to talk. Reply: 'Noted.'",
+      "March 10 - Tala, Reading Club. Asked to talk again. Reply: 'Noted.'",
+      "March 12 - Aircon repair. Reply: 'URGENT! Please come today!'",
+      "March 17 - Tala left a letter. Filed under: Thank-You Letters."
+    ]
+  },
+  "tala_letter": {
+    "title": "Tala's last letter", "required": true, "clue": "c4_letter",
+    "lines": [
+      "Dear Ma'am, salamat po sa lahat.",
+      "I'm okay naman po. I just go quiet a lot lately.",
+      "I set out six chairs every Friday and put back five.",
+      "I keep saying I'm only tired. It is not only tired. It is ____.",
+      "Pwede po ba akong ____? Kahit sandali lang.",
+      "If you are busy, okay lang po. Pero sana ____ for the last line.",
+      "- Tala"
+    ]
+  },
+  "faculty_book": {
+    "title": "Book: Office Replies, Volume 9", "clue": "faculty_book", "long": true,
+    "lines": [
+      "This volume lists every reply sent by this office in ten years.",
+      "'Noted' appears 4,112 times.",
+      "'Noted with thanks' appears 1,650 times. The thanks were mostly automatic.",
+      "'How are you?' appears twice. Both were typed by mistake.",
+      "One of those two students still keeps the printout."
+    ]
+  },
+
+  "guest_log": {
+    "title": "Reading Club guest log", "required": true, "clue": "c5_table",
+    "lines": [
+      "Friday. Present: Tala, Hairodin, Juan. Six chairs.",
+      "Friday. Present: Tala, Juan. Six chairs.",
+      "Friday. Present: Tala. Six chairs.",
+      "Friday. Present: Tala, and the small one under the table. Six chairs.",
+      "Friday. Baka bukas."
+    ]
+  },
+  "library_book1": {
+    "title": "Book: Field Guide to Small Creatures", "clue": "library_book1", "long": true,
+    "lines": [
+      "Entry 404: The word-eater. Size: one eraser. Ears: folded, like a page.",
+      "It does not hunt. It eats only the words that readers drop.",
+      "Fed on commas, it stays small and polite.",
+      "Fed on things people needed to say, it grows. It does not know why.",
+      "Care: read near it. Finish your sentences."
+    ]
+  },
+  "library_book2": {
+    "title": "Book: The Book with No Ending", "clue": "library_book2", "long": true,
+    "lines": [
+      "This book has no ending because nobody has told the author they got here.",
+      "Most readers leave around page 12. Okay lang. Page 12 is a bit dry.",
+      "Page 90 has a joke about a carabao. It is worth it.",
+      "You are now on the last page.",
+      "You stayed. Salamat."
+    ]
+  },
+  "archive_label": {
+    "title": "A label on a sealed shelf", "lv": 10,
+    "lines": [
+      "If you can read this label, you have read almost everything in this school.",
+      "Congratulations. The author of this label had a very long day.",
+      "She hopes yours was better. Kumain ka na ba?"
+    ]
+  }
+}

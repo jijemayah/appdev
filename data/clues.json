@@ -1,0 +1,35 @@
+{
+  "pro_page": {"chapter": 0, "title": "A torn page", "text": "Someone called T. kept the Reading Club's door open, kahit mag-isa na lang."},
+  "pro_notice": {"chapter": 0, "title": "The club notice", "text": "The Reading Club was marked inactive a year ago. Nobody signed the notice."},
+  "hall_poster": {"chapter": 0, "optional": true, "title": "The old poster", "text": "The Reading Club's rule: 'Read to the end. Then ask how the writer is.'"},
+
+  "c1_jj": {"chapter": 1, "title": "JJ's side", "text": "JJ sent one message about the food booth. Enzo left the group chat right after."},
+  "c1_enzo": {"chapter": 1, "title": "Enzo's side", "text": "Enzo believes JJ cancelled his booth. He practiced the recipe for two weeks."},
+  "c1_chat": {"chapter": 1, "title": "The group chat", "text": "JJ wrote 'huwag MUNA'. Not 'never'. Just 'not yet'."},
+  "c1_bing": {"chapter": 1, "title": "Ate Bing saw it", "text": "Enzo read the message while carrying three trays."},
+  "canteen_poster": {"chapter": 1, "optional": true, "title": "Canteen rule no. 7", "text": "'Kung may kaaway ka, kumain muna. Then read the message again.'"},
+
+  "c2_juan": {"chapter": 2, "title": "Juan's quiz", "text": "Juan answered everything and still got a zero for 'not following instructions'."},
+  "c2_sheet": {"chapter": 2, "title": "The instruction sheet", "text": "Only the even-numbered items had to be answered."},
+  "c2_board": {"chapter": 2, "title": "The blackboard", "text": "Removal exam today, 3 PM. Room 204, hindi 240."},
+  "c2_habit": {"chapter": 2, "title": "Why Juan rushes", "text": "Juan hurries because he is afraid of being the last one still reading."},
+  "c2_cards": {"chapter": 2, "title": "Tutor cards", "text": "A tutor who signed as T. met Juan every Tuesday and never called him slow."},
+  "c2_tala": {"chapter": 2, "title": "Her name is Tala", "text": "Juan remembered her name. Saying it out loud made the lights flicker."},
+  "class_book": {"chapter": 2, "optional": true, "title": "How to Read a Recipe", "text": "A recipe read halfway is just a list of groceries."},
+
+  "c3_anjela": {"chapter": 3, "title": "Anjela's worry", "text": "Everyone signed page 1 of the plan. Nobody turned to page 4."},
+  "c3_plan": {"chapter": 3, "title": "The Library Refresh", "text": "The fine print turns the library into storage for chairs and tarpaulins."},
+  "council_poster": {"chapter": 3, "optional": true, "title": "Minutes of a meeting", "text": "T. asked the council for six chairs. The reply was 'seen'."},
+
+  "c4_hai": {"chapter": 4, "title": "Hairodin's empty chair", "text": "Hairodin was a Reading Club member. He stopped coming and never told Tala why."},
+  "c4_dalisay": {"chapter": 4, "title": "'She was always smiling'", "text": "Ma'am Dalisay remembers a cheerful student and a thank-you letter."},
+  "c4_log": {"chapter": 4, "title": "The office logbook", "text": "Tala asked to talk twice. Both times the reply was 'Noted.'"},
+  "c4_drawer": {"chapter": 4, "title": "The wrong drawer", "text": "Tala's letter was filed under 'Thank-You Letters'."},
+  "c4_letter": {"chapter": 4, "title": "Tala's last letter", "text": "A polite letter with holes in it. The holes are where it hurts."},
+  "c4_crumbs": {"chapter": 4, "title": "Letter crumbs", "text": "Tiny bite marks around every missing word. The crumbs smell like ink."},
+  "faculty_book": {"chapter": 4, "optional": true, "title": "Office Replies, Volume 9", "text": "'Noted' appears 4,112 times. 'How are you?' appears twice."},
+
+  "c5_table": {"chapter": 5, "title": "Six chairs", "text": "The club table is still set for six. The guest log ends with 'Baka bukas.'"},
+  "library_book1": {"chapter": 5, "optional": true, "title": "Field Guide to Small Creatures", "text": "The word-eater does not hunt. It only eats what readers drop."},
+  "library_book2": {"chapter": 5, "optional": true, "title": "The Book with No Ending", "text": "The last page says: 'You stayed. Salamat.'"}
+}

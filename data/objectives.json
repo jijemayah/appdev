@@ -1,0 +1,36 @@
+[
+  {"done": "met_ngat", "chapter": "Prologue", "area": "hall", "target": "torn_page", "text": "Look at the page on the hallway floor."},
+  {"done": "pro_done", "chapter": "Prologue", "area": "hall", "target": "hall_board", "text": "Read the notice on the bulletin board."},
+
+  {"done": "c1_jj", "chapter": "Chapter 1: Muna", "area": "canteen", "target": "jj", "text": "Go to the canteen. JJ looks upset."},
+  {"done": "c1_enzo", "chapter": "Chapter 1: Muna", "area": "canteen", "target": "enzo", "text": "Hear Enzo's side."},
+  {"done": "c1_p1", "chapter": "Chapter 1: Muna", "area": "canteen", "target": "laptop", "text": "Read the group chat on JJ's laptop."},
+  {"done": "c1_p2", "chapter": "Chapter 1: Muna", "area": "canteen", "target": "bing", "text": "Ask Ate Bing what she saw."},
+  {"done": "ch1_done", "chapter": "Chapter 1: Muna", "area": "canteen", "target": "enzo", "text": "Bring the proof to Enzo and JJ."},
+
+  {"done": "c2_juan", "chapter": "Chapter 2: Even Numbers", "area": "classrooms", "target": "juan", "text": "The classrooms are open. Talk to Juan."},
+  {"done": "c2_p1", "chapter": "Chapter 2: Even Numbers", "area": "classrooms", "target": "quiz_desk", "text": "Read the instructions of Juan's quiz."},
+  {"done": "c2_board", "chapter": "Chapter 2: Even Numbers", "area": "classrooms", "target": "blackboard", "text": "Check the blackboard for the removal exam."},
+  {"done": "c2_p2", "chapter": "Chapter 2: Even Numbers", "area": "classrooms", "target": "juan", "text": "Practice with Juan before the exam."},
+  {"done": "c2_p3", "chapter": "Chapter 2: Even Numbers", "area": "classrooms", "target": "card_box", "text": "Look for the old tutor cards on the back shelf."},
+  {"done": "c2_tala", "chapter": "Chapter 2: Even Numbers", "area": "classrooms", "target": "juan", "text": "Ask Juan who T. is."},
+  {"done": "ch2_done", "chapter": "Chapter 2: Even Numbers", "area": "classrooms", "target": "ramil", "text": "Explain Juan's quiz to Sir Ramil."},
+
+  {"done": "c3_anjela", "chapter": "Chapter 3: Fine Print", "area": "council", "target": "anjela", "text": "The Student Council is meeting. Talk to Anjela."},
+  {"done": "c3_p1", "chapter": "Chapter 3: Fine Print", "area": "council", "target": "plan_table", "text": "Read the whole Library Refresh plan."},
+  {"done": "ch3_done", "chapter": "Chapter 3: Fine Print", "area": "council", "target": "angelo", "text": "Show Angelo the fine print."},
+
+  {"done": "c4_hai", "chapter": "Chapter 4: Noted", "area": "faculty", "target": "hairodin", "text": "Hairodin is waiting in the Faculty Room."},
+  {"done": "c4_dalisay", "chapter": "Chapter 4: Noted", "area": "faculty", "target": "dalisay", "text": "Ask Ma'am Dalisay about Tala."},
+  {"done": "c4_p1", "chapter": "Chapter 4: Noted", "area": "faculty", "target": "logbook", "text": "Check the office logbook."},
+  {"done": "c4_p2", "chapter": "Chapter 4: Noted", "area": "faculty", "target": "drawer", "text": "Find the letter in the Thank-You drawer."},
+  {"done": "c4_p3", "chapter": "Chapter 4: Noted", "area": "faculty", "target": "crumbs", "text": "Look at the crumbs under the desk."},
+  {"done": "ch4_done", "chapter": "Chapter 4: Noted", "area": "faculty", "target": "dalisay", "text": "Read the letter with Ma'am Dalisay."},
+
+  {"done": "c5_met", "chapter": "Chapter 5: What Was Skipped", "area": "library", "target": "bigngat", "text": "Follow Ngat into the Library Archives."},
+  {"done": "c5_rebuild", "chapter": "Chapter 5: What Was Skipped", "area": "library", "target": "club_table", "text": "Rebuild Tala's letter at the club table."},
+  {"done": "c5_conf", "chapter": "Chapter 5: What Was Skipped", "area": "library", "target": "bigngat", "text": "Go back to Ngat. Read with it."},
+  {"done": "ch5_done", "chapter": "Chapter 5: What Was Skipped", "area": "library", "target": "tala", "text": "Someone is by the big window."},
+
+  {"done": "finale_done", "chapter": "Finale: Assembly", "area": "canteen", "target": "mic", "text": "Everyone is in the canteen. Read Tala's letter aloud."}
+]

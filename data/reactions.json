@@ -1,0 +1,23 @@
+{
+  "wrong_line": [
+    "Right answer! But that line is just standing there, looking innocent.",
+    "Tama ang sagot! Pero 'yang linya, napadaan lang.",
+    "Yes! Now show me WHERE it says that. That line only says hello.",
+    "Correct answer, wrong witness. Try another line."
+  ],
+  "wrong_answer": [
+    "Good line! It is pointing at a different answer, though.",
+    "That line knows the truth. The answer you picked does not.",
+    "Ang ganda ng linya! Read it once more, slowly. What is it really saying?"
+  ],
+  "wrong_both": [
+    "Hmm. Basahin natin ulit. The page is not going anywhere.",
+    "Even I would not eat that answer, and I eat semicolons.",
+    "Okay lang! One finger, one line, walang madalian."
+  ],
+  "reread": [
+    "Take your time with the text first.",
+    "The answer is still in there. Promise.",
+    "Basa ulit. No rush."
+  ]
+}

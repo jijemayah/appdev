@@ -1,0 +1,56 @@
+{
+  "page_0": {
+    "title": "Page 1: The Open Door",
+    "where": "Main Hallway",
+    "lines": [
+      "The Reading Club still meets every Friday, kahit ako na lang.",
+      "I leave the door open, para kung may dumating, hindi na kakatok.",
+      "Please read until the end. - T."
+    ]
+  },
+  "page_1": {
+    "title": "Page 2: Nodding",
+    "where": "Canteen",
+    "lines": [
+      "Today I told a joke with no punchline, para malaman kung may nakikinig.",
+      "Everyone laughed. I laughed too.",
+      "Ang ingay ng canteen, pero ang tahimik."
+    ]
+  },
+  "page_2": {
+    "title": "Page 3: Tuesdays",
+    "where": "Classrooms",
+    "lines": [
+      "Juan finished a whole page today. One finger, one line, walang madalian.",
+      "He said thank you four times.",
+      "I wanted to say it back. Tuesdays are my favorite."
+    ]
+  },
+  "page_3": {
+    "title": "Page 4: Seen",
+    "where": "Student Council",
+    "lines": [
+      "I asked for six chairs. I practiced the whole speech.",
+      "The reply was one word: seen.",
+      "Tama naman. They saw it. They just did not read it."
+    ]
+  },
+  "page_4": {
+    "title": "Page 5: Practice",
+    "where": "Faculty Room",
+    "lines": [
+      "I practiced in the mirror: 'Ma'am, may sasabihin po ako.'",
+      "When I got there I said, 'Thank you po for everything.'",
+      "Magkaiba 'yon. I hope she can tell."
+    ]
+  },
+  "page_5": {
+    "title": "Page 6: Good Company",
+    "where": "Library Archives",
+    "lines": [
+      "May maliit na nilalang sa ilalim ng mesa. It eats the words people drop.",
+      "I leave it a few crumbs of poetry. It has very good manners.",
+      "It never says anything, but it stays. Good company, 'yon."
+    ]
+  }
+}

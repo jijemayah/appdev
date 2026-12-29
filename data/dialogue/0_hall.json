@@ -1,0 +1,198 @@
+{
+  "start": [
+    ["", "Pamantasan ng Malulupit. First day."],
+    ["", "The registration form asked for your name twice. You wrote {name} both times. The clerk nodded without looking up."],
+    ["", "Ang haba ng hallway. Halfway down, there is a piece of paper on the floor. People have been stepping around it."]
+  ],
+
+  "torn_page": [
+    {"if": "met_ngat", "then": [
+      {"read": "torn_page"}
+    ], "else": [
+      ["", "A page torn from a journal. There are shoe prints on it, but no one has picked it up."],
+      {"read": "torn_page"},
+      {"page": "page_0"},
+      {"fx": "sfx", "name": "page"},
+      ["", "You read it to the last line. Something under the bench drops what it was chewing."],
+      {"set": "met_ngat"},
+      {"fx": "sfx", "name": "pop"},
+      {"if": "ngat_remembers", "then": [
+        ["ngat:sad", "...Ikaw ulit."],
+        ["ngat:sad", "You do not remember me. That is okay. No one did, last time. I remember enough for both of us."],
+        ["ngat:sad", "Last time you read the letter, but you changed what it meant. The pages went white. I was so full, {name}. It hurt."],
+        {"choice": [
+          {"text": "I'll read properly this time.", "then": [
+            {"set": "promised"},
+            ["ngat:happy", "Okay. I believe you. I am very small, so it does not take much belief to fill me up."]
+          ]},
+          {"text": "I'm just looking around.", "then": [
+            ["ngat", "Then look slowly. Please. Things disappear when you look too fast."]
+          ]}
+        ], "ask": ["ngat", "So I have to ask. Will you read properly this time?"]}
+      ], "else": [
+        ["ngat:shock", "You read it! To the END! With your EYES!"],
+        ["ngat", "Sorry. Hello. Ako si Ngat. I live in the space between the lines. Mura ang renta."],
+        ["ngat:happy", "I eat words. Not from books! Never from books. Only the ones people skip. The floor here is a buffet."]
+      ]},
+      ["ngat", "That page has a hole in it. See? 'Some days I...' and then nothing. Weird, 'no?"],
+      ["ngat", "It has a little blue ink on it, just like my mouth. What a coincidence. Anyway!"],
+      ["ngat", "Do you want to find out who wrote it? First, a warm-up. Anyone can guess. Readers can point to the line that PROVES it."],
+      {"puzzle": "pro_proof"},
+      ["ngat:happy", "Ayan! An answer with a line to stand on. It will not fall over."],
+      ["ngat", "Sasama ako sa 'yo. I am light and I do not eat much. That is a lie. But I am light."],
+      ["ngat", "There is a notice on the bulletin board about that club. Tingnan natin."]
+    ]}
+  ],
+
+  "hall_board": [
+    {"if": "not met_ngat", "then": [
+      ["", "A bulletin board. There are so many notices that they have become wallpaper."],
+      ["", "The paper on the floor behind you looks lonelier."]
+    ], "else": [
+      {"read": "club_notice"},
+      {"if": "not pro_done", "then": [
+        {"puzzle": "pro_proof"},
+        ["ngat", "'No members present.' And then: 'One student was present.' Those two sentences are not speaking to each other."],
+        ["ngat", "T. was there. They looked at her and wrote down 'no one'."],
+        {"set": "pro_done"},
+        {"fx": "sfx", "name": "door"},
+        ["ngat:shock", "Hoy, naririnig mo ba 'yon? Someone is shouting in the canteen. Something about bananas."],
+        ["ngat", "The canteen is the first door on the upper wall. Doors here open for people who read enough. Your LV will tell you."],
+        ["ngat", "And if you see a glowing bookmark, touch it. It remembers your place. Unlike most people."]
+      ], "else": [
+        ["ngat", "One day someone will sign it. Preferably after reading it."]
+      ]}
+    ]}
+  ],
+
+  "isko": [
+    {"if": "not pro_done", "then": [
+      ["isko", "Transferee? Welcome, {name}. ID? Ay, bago pa lang. Sige, tiwala na lang muna."],
+      ["isko", "May papel sa sahig doon. Ilang buwan ko nang nakikita. Hindi ko pinupulot kasi baka may babalik."]
+    ], "else": [
+      {"if": "not glasses", "then": [
+        ["isko", "Hoy, {name}! Nagbabasa ka ng notice? Kusa? Walang pumipilit sa 'yo?"],
+        ["isko", "Sandali. Matagal na 'to sa lost and found. Reading glasses. Walang kumukuha, kasi walang nagbabasa ng listahan."],
+        {"item": "glasses"},
+        ["isko", "Bagay sa 'yo. Long texts will feel shorter. Or you will feel longer. Isa sa dalawa."]
+      ]},
+      {"if": "not bug_hall", "then": [
+        ["isko", "May bugtong ako. Walang nakakasagot, kasi walang tumitigil para makinig."],
+        {"puzzle": "bug_hall"},
+        ["isko", "Ha! Pinto! Trenta'y dos anyos na akong nakabantay sa sagot."]
+      ], "else": [
+        {"if": "ch4_done", "then": [
+          ["isko", "Bukas na ang library. Hindi naman talaga naka-lock 'yan. No one ever tried the handle."]
+        ], "else": [
+          {"if": "ch2_done", "then": [
+            ["isko", "Si Tala? 'Yong batang may dalang mga upuan? Siya lang ang bumabati sa 'kin ng 'Magandang gabi' at naghihintay ng sagot."],
+            ["isko", "...Kailan ko nga ba siya huling nakita?"]
+          ], "else": [
+            ["isko", "Read the door signs, ha. Isa lang ang hiling ko sa buhay."]
+          ]}
+        ]}
+      ]}
+    ]}
+  ],
+
+  "hall_hairodin": [
+    {"if": "not ch1_done", "then": [
+      ["hairodin", "Assalamu alaikum. Hello. Hairodin. I just sit here between shifts."],
+      ["hairodin", "This used to be the reading corner. Now it is where people charge their phones. I kept the chair, at least."],
+      ["hairodin", "Come back when you have a minute. I might have something for you."]
+    ], "else": [
+      {"if": "not library_card", "then": [
+        ["hairodin", "I heard what you did in the canteen. You made them read the message twice. That is rare here."],
+        ["hairodin", "Take this. It's my spare library card. There are marked shelves around campus. Optional books. Walang quiz."],
+        {"item": "library_card"},
+        ["hairodin", "A friend gave it to me. She said a card is only plastic until you open something with it."]
+      ], "else": [
+        {"if": "ch2_done", "then": [
+          ["hairodin:sad", "You found her tutor cards? Tala's?"],
+          ["hairodin:sad", "...I have work in the Faculty Room later. Let's talk there. I owe someone an explanation."]
+        ], "else": [
+          ["hairodin", "The shelf in the classrooms has a cookbook that is not about cooking. Try it."]
+        ]}
+      ]}
+    ]}
+  ],
+
+  "hall_poster": [
+    {"read": "hall_poster"},
+    {"if": "lv < 4", "then": [
+      ["ngat", "Scrambled! It is not you. Some texts just wait until you have read more. Come back at LV 4."]
+    ], "else": [
+      {"if": "ch4_done", "then": [
+        ["", "Read to the end. Then ask how the writer is."]
+      ], "else": [
+        ["ngat", "'Then ask how the writer is.' That is a good rule. My stomach feels funny."]
+      ]}
+    ]}
+  ],
+
+  "review_board": [
+    {"if": "not ch1_done", "then": [
+      ["", "REVIEW BOARD. 'Finish a chapter of your day, then come back and see what stayed.' It is blank for now."]
+    ], "else": [
+      ["", "The Review Board. New chalk writing appears whenever you finish a chapter."],
+      {"if": "not rev_1", "then": [{"puzzle": "rev_1"}]},
+      {"if": "ch2_done and not rev_2", "then": [{"puzzle": "rev_2"}]},
+      {"if": "ch3_done and not rev_3", "then": [{"puzzle": "rev_3"}]},
+      {"if": "ch4_done and not rev_4", "then": [{"puzzle": "rev_4"}]},
+      {"if": "ch5_done and not rev_5", "then": [{"puzzle": "rev_5"}]},
+      ["", "Nothing else to review for now. The chalk dust settles, satisfied."]
+    ]}
+  ],
+
+  "vending": [
+    ["", "A vending machine. The label says EXACT CHANGE ONLY. Under it, in smaller letters: 'or a compliment'."],
+    {"choice": [
+      {"text": "\"Ang ganda ng ilaw mo.\"", "then": [
+        {"fx": "sfx", "name": "pop"},
+        ["", "The machine hums happily. Nothing comes out, but now you both feel better."]
+      ]},
+      {"text": "Walk away"}
+    ]}
+  ],
+  "hall_window": [
+    ["", "The afternoon is very orange. Someone wrote 'kumusta ka' in the dust on the glass. No one has answered it."],
+    {"if": "ch1_done", "then": [["", "You write 'okay lang, ikaw?' underneath."]]}
+  ],
+  "hall_plant": [
+    ["", "A potted plant. The care card says 'Water me on Mondays.' The soil says it has been many Mondays."]
+  ],
+
+  "bm_hall": [
+    ["", "The bookmark glows like a hallway light someone left on for you."],
+    {"goto": "save_prompt"}
+  ],
+  "bm_canteen": [
+    ["", "The bookmark smells faintly of garlic rice. It is saving you a seat."],
+    {"goto": "save_prompt"}
+  ],
+  "bm_classrooms": [
+    ["", "The bookmark raises its ribbon, as if it knows the answer."],
+    {"goto": "save_prompt"}
+  ],
+  "bm_council": [
+    ["", "The bookmark moves to approve you. The motion is carried."],
+    {"goto": "save_prompt"}
+  ],
+  "bm_faculty": [
+    ["", "The bookmark looks up when you come in. It is the first one in this room to do that."],
+    {"goto": "save_prompt"}
+  ],
+  "bm_library": [
+    ["", "The bookmark has been here for a year, holding someone's place. It has room for yours, too."],
+    {"goto": "save_prompt"}
+  ],
+  "save_prompt": [
+    {"choice": [
+      {"text": "Save", "then": [
+        {"fx": "save"},
+        ["", "Your place is marked. It will still be here."]
+      ]},
+      {"text": "Not yet"}
+    ], "ask": ["", "Mark this page?"]}
+  ]
+}

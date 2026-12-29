@@ -1,0 +1,37 @@
+{
+  "every_word": {
+    "title": "Every Word", "picture": "end_every_word", "music": "finale",
+    "text": [
+      "You read the last line, and nobody looked at a phone.",
+      "By the third chair, someone was standing. Solid. Out of breath. Nakangiti.",
+      "\"You got to the end,\" Tala said. \"Walang nakakarating sa dulo.\"",
+      "Hairodin pulled out a chair. Juan pulled out another. Enzo brought food for twelve.",
+      "On Friday there were six chairs by the big window. They needed nine.",
+      "Under the table, a small creature was served a very good comma.",
+      "And the door stayed open, para kung may dumating, hindi na kakatok."
+    ]
+  },
+  "gets_mo_na": {
+    "title": "Gets Mo Na?", "picture": "end_gets_mo_na", "music": "hall",
+    "text": [
+      "You read the letter. Most of it reached them.",
+      "Near the window, the air folded, and there she was. Faint, like pencil.",
+      "\"Okay na 'to,\" Tala said. \"You read a lot of me. The rest can wait.\"",
+      "Some days you can see her clearly. Some days, only the open door.",
+      "Juan saves her a seat on Tuesdays. It is not always empty.",
+      "There are still a few words left to find. Gets mo na?"
+    ]
+  },
+  "blank_page": {
+    "title": "Blank Page", "picture": "end_blank_page", "music": "blank",
+    "text": [
+      "You read the letter. You just did not read what it said.",
+      "The people in the canteen nodded. Then they forgot what they were nodding at.",
+      "Then they forgot who was sitting beside them.",
+      "The name tags went first. JJ.   nzo.  nj l .  u n.        .",
+      "No one was angry. There was no one left who remembered enough to be.",
+      "Somewhere, something small was very, very full, and it was crying.",
+      "                                        "
+    ]
+  }
+}

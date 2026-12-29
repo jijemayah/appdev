@@ -1,0 +1,118 @@
+{
+  "bigngat": [
+    {"if": "not c5_met", "then": [
+      {"fx": "shake"},
+      ["ngatbig", "DO NOT COME CLOSER. I AM VERY BIG NOW AND I DO NOT KNOW WHERE MY EDGES ARE."],
+      ["", "It fills the aisle from shelf to shelf. Words crawl under its skin: sorry, wait, nevermind, okay lang, okay lang, okay lang."],
+      ["ngatbig:sad", "EVERY TIME SOMEONE SKIPPED HER, I GOT A LITTLE BIGGER. I THOUGHT I WAS GROWING UP."],
+      ["ngatbig:sad", "I TRIED TO SPIT THEM OUT. SOME OF THEM CAME. THEY ARE ON THE CLUB TABLE. BUT I DO NOT KNOW WHERE THEY GO. I ONLY EVER ATE THEM."],
+      {"set": "c5_met"},
+      ["", "Ngat turns its huge face to the wall so that you do not have to look at it. The club table is behind you, under the lamp."],
+      {"end": true}
+    ]},
+    {"if": "not c5_rebuild", "then": [
+      ["ngatbig:sad", "THE TABLE. PLEASE. YOU ARE THE ONE WHO READS."],
+      {"end": true}
+    ]},
+    {"if": "not c5_conf", "then": [
+      ["ngatbig:sad", "YOU PUT THEM BACK. I FELT IT. THREE HOLES CLOSED IN ME."],
+      ["ngatbig:sad", "IT IS NOT ENOUGH. YOU SHOULD GO. I AM THE THING THAT ATE HER."],
+      ["", "This is not a fight. It is someone you know, reading themselves wrong. You sit down on the floor and open the pages."],
+      {"puzzle": "c5_conf"},
+      ["ngatbig:sad", "SHE LEFT ME CRUMBS. ON PURPOSE. SHE KNEW I WAS THERE, AND SHE..."],
+      {"choice": [
+        {"text": "\"She called you good company. Those were her words.\"", "kind": "honest", "then": [
+          ["ngatbig:happy", "GOOD COMPANY. TWO WORDS. I AM GOING TO KEEP THEM. NOT EAT THEM. KEEP."]
+        ]},
+        {"text": "\"She said you were a very hungry cat?\"", "kind": "mistake", "then": [
+          ["ngatbig", "A CAT? ...NO. BUT I AM FLATTERED. EXTRA RICE IS VERY RESPECTED."]
+        ]},
+        {"text": "\"She only fed you so you'd leave her alone.\"", "kind": "twist", "then": [
+          ["ngatbig:sad", "...OH. THAT IS NOT WHAT THE PAGE SAID. BUT YOU SAID IT WITH HER PAGE IN YOUR HAND."],
+          ["", "Somewhere on the shelves, a word goes out like a lamp."]
+        ]}
+      ], "id": "t5_ngat", "ask": ["ngatbig:sad", "READ IT TO ME ONE MORE TIME, {name}. WHAT DID SHE SAY ABOUT ME?"]},
+      {"fx": "shake"},
+      {"fx": "sfx", "name": "release"},
+      ["", "Ngat opens its mouth, and a year of words flies out. They go up like birds and settle back onto the shelves."],
+      {"set": "ngat_small"},
+      ["ngat", "*hic*"],
+      ["ngat:happy", "I can see my feet! Hello, feet! {name}, look, there is someone by the big window."]
+    ]}
+  ],
+
+  "club_table": [
+    {"if": "not c5_met", "then": [
+      ["", "A round table with six chairs. There is no dust on it. Something huge is breathing in the next aisle."],
+      {"end": true}
+    ]},
+    {"read": "guest_log"},
+    {"if": "not c5_rebuild", "then": [
+      ["", "'And the small one under the table.' She counted it as present."],
+      ["", "Wet, inky words lie scattered around Tala's letter. They need to be put back where they belong."],
+      {"puzzle": "c5_rebuild"},
+      {"fx": "sfx", "name": "page"},
+      ["", "The last hole closes. For the first time in a year, the letter says everything it wanted to say."],
+      ["", "In the next aisle, the breathing gets a little quieter."]
+    ]}
+  ],
+
+  "tala": [
+    {"if": "not ch5_done", "then": [
+      ["", "By the big window, the light bends around a shape. A cardigan. A star hair clip. Someone holding a chair."],
+      ["tala:sad", "...you can see me?"],
+      ["tala", "Most people look right at me and say 'okay' and keep walking. Nakakatawa nga. I started saying 'okay' back."],
+      ["ngat:sad", "Tala. Ako 'to. I am the one under the table. I ate your... I am so sorry. I did not know they were yours."],
+      ["tala:happy", "Ikaw pala! I never knew your name. You were the only one who stayed until the end of the meeting."],
+      {"page": "page_5"},
+      {"fx": "sfx", "name": "page"},
+      ["tala", "This is the last page. I was going to leave it under the table for you, small one. But I kept fading through it."],
+      ["tala:sad", "{name}. You read my letter. The whole letter. I have to ask."],
+      {"choice": [
+        {"text": "\"That you were lonely, and you were asking for company.\"", "kind": "honest", "then": [
+          ["tala:sad", "...Oo. 'Yon lang. That is all it ever said."],
+          ["tala:happy", "Ang gaan pala. When someone else says it."]
+        ]},
+        {"text": "\"That you wanted better chairs?\"", "kind": "mistake", "then": [
+          ["tala:happy", "Ha! I mean, they do wobble. But no. It was never about the chairs. It was about who sits in them."]
+        ]},
+        {"text": "\"That you were being dramatic.\"", "kind": "twist", "then": [
+          ["tala:sad", "Ah. Okay. ...Okay lang."],
+          ["", "She says it the same way she wrote it. The light passes through her a little more easily now."]
+        ]}
+      ], "id": "t5_tala", "ask": ["tala:sad", "What did it say to you?"]},
+      ["tala", "I can't leave the window. Parang kulang pa ako. I think it needs to be heard by more than one person."],
+      {"fx": "sfx", "name": "door"},
+      ["", "Footsteps in the hall. Hairodin puts his head in, out of breath. Behind him, a lot of people are trying to be quiet."],
+      ["hairodin", "Everyone's in the canteen. JJ, Enzo, Juan, Anjela, Angelo, Sir, Ma'am. All of them. No phones. Will you read it to them, {name}?"],
+      {"set": "ch5_done"},
+      {"fx": "sfx", "name": "chapter"},
+      ["ngat", "Last chapter. If there are pages you have not found, or chalk you have not answered, now is a good time to look back."]
+    ], "else": [
+      ["tala", "I'll be here. Take your time. Ako pa. I am very good at waiting."],
+      {"if": "page_count < 6", "then": [
+        ["tala", "I left other pages around the campus. Behind things, mostly. In places where only a careful person would look."]
+      ]}
+    ]}
+  ],
+
+  "lib_shelf1": [
+    {"if": "library_card", "then": [
+      {"read": "library_book1"}
+    ], "else": [["", "A marked shelf: 'OPTIONAL BOOKS. Library card, please.' Hairodin once had a spare. Try the hallway or the Faculty Room."]]}
+  ],
+  "lib_shelf2": [
+    {"if": "library_card", "then": [
+      {"read": "library_book2"}
+    ], "else": [["", "A marked shelf: 'OPTIONAL BOOKS. Library card, please.' It has waited this long. It can wait a bit more."]]}
+  ],
+  "archive_label": [
+    {"read": "archive_label"}
+  ],
+  "lib_chairs": [
+    ["", "Plastic chairs, stacked by one person. You can tell. The stack leans to where she got tired."]
+  ],
+  "lib_lamp": [
+    ["", "A reading lamp. The switch is worn smooth. Someone turned it on every Friday for a year."]
+  ]
+}

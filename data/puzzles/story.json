@@ -1,0 +1,518 @@
+{
+  "pro_proof": {
+    "kind": "proof", "speaker": "ngat", "passage_from": "torn_page",
+    "rounds": [{
+      "question": "What do we know about the person who wrote this page?",
+      "answers": [
+        "She is the only one still going to the club",
+        "She is locked outside the library",
+        "She wants the Reading Club to close"
+      ],
+      "proof": [1],
+      "react": [
+        "Locked out? She OPENED the door! I should know, I live near doors.",
+        "Close the club? Then why does she leave the door open? My ears are folding."
+      ]
+    }]
+  },
+
+  "c1_p1": {
+    "kind": "proof", "speaker": "ngat", "passage_from": "group_chat",
+    "rounds": [{
+      "question": "What did JJ really ask the group to do?",
+      "answers": [
+        "Wait first before buying the ingredients",
+        "Cancel Enzo's food booth",
+        "Buy the ingredients tomorrow morning"
+      ],
+      "proof": [0],
+      "react": [
+        "Cancel? I looked for that word everywhere. I even checked under the emoji.",
+        "Tomorrow is only the signing! You just bought forty bananas with no budget."
+      ]
+    }]
+  },
+  "c1_p2": {
+    "kind": "proof", "speaker": "bing",
+    "passage": [
+      "Ate Bing: Tatlong tray ang dala ni Enzo kagabi. Three! Isang kamay lang.",
+      "Ate Bing: Tumunog ang phone niya. Two seconds lang niya tiningnan ang message.",
+      "Ate Bing: Tapos namutla siya. He put down the trays and sat over there.",
+      "Ate Bing: Hindi na niya binasa ulit. He just stared at the soup."
+    ],
+    "rounds": [{
+      "question": "Why did Enzo misunderstand JJ's message?",
+      "answers": [
+        "He only glanced at it while his hands were full",
+        "He was already angry at JJ",
+        "The soup was too hot"
+      ],
+      "proof": [1],
+      "react": [
+        "Galit? Hindi, anak. Before the message, he was singing. Off-key, pero masaya.",
+        "Ang sabaw ko? Walang kasalanan ang sabaw ko!"
+      ]
+    }]
+  },
+  "c1_conf": {
+    "kind": "confrontation", "speaker": "enzo",
+    "rounds": [
+      {
+        "speaker": "enzo",
+        "claim": "He said DON'T buy. Period! My booth is dead! Namatay nang hindi natitikman!",
+        "question": "What is Enzo missing?",
+        "passage": [
+          "JJ: Guys, huwag muna tayong bumili ng ingredients.",
+          "JJ: Hindi pa approved ang budget. Bukas pa ang pirma.",
+          "Enzo: huwag bumili?? so cancelled na pala ang booth ko"
+        ],
+        "answers": [
+          "JJ said 'muna', so it means not yet, not never",
+          "JJ said the budget was rejected",
+          "JJ said someone else will cook"
+        ],
+        "proof": [0],
+        "react": [
+          "Rejected?! Now I have TWO heartbreaks!",
+          "Someone else?! Sino?! Si Ate Bing?! ...Okay, fair, but still!"
+        ]
+      },
+      {
+        "speaker": "jj",
+        "claim": "Eh bakit siya nag-leave agad? He just wanted to make me look bad.",
+        "question": "What is JJ missing?",
+        "passage": [
+          "Enzo: Two weeks kong pinraktis 'yong recipe. Every night.",
+          "Enzo: My lola lent me her good pan. The GOOD pan, JJ.",
+          "Enzo: I left the chat kasi ayokong may makakitang umiiyak ako."
+        ],
+        "answers": [
+          "Enzo left because he was hurt, not to embarrass JJ",
+          "Enzo left because he found a better group",
+          "Enzo left because his lola needed the pan"
+        ],
+        "proof": [2],
+        "react": [
+          "Better group? Wala namang tatanggap sa kanya, ang ingay niya magluto!",
+          "The pan is important, pero hindi 'yan ang dahilan."
+        ]
+      }
+    ]
+  },
+
+  "c2_p1": {
+    "kind": "proof", "speaker": "ngat", "passage_from": "quiz_sheet",
+    "rounds": [{
+      "question": "Juan answered all ten items. What did the sheet ask for?",
+      "answers": [
+        "Only items 2, 4, 6, 8 and 10",
+        "Any five items that he likes",
+        "All ten items, but faster"
+      ],
+      "proof": [1],
+      "react": [
+        "Any five? That is a buffet. This is a quiz.",
+        "Faster?! The poor boy is already a blur!"
+      ]
+    }]
+  },
+  "c2_p2": {
+    "kind": "proof", "speaker": "ngat",
+    "passage": [
+      "Juan: Kapag nagsimula na ang quiz, naririnig ko ang mga papel. Flip. Flip. Flip.",
+      "Juan: Everyone is on page two, and I am still on the first line.",
+      "Juan: Ayokong ako na lang ang natitirang nagbabasa. So I skip.",
+      "Juan: Then I answer whatever I think it says."
+    ],
+    "rounds": [{
+      "question": "Why does Juan skip the instructions?",
+      "answers": [
+        "He is afraid of being the last one still reading",
+        "He thinks instructions are useless",
+        "The sound of paper makes him sleepy"
+      ],
+      "proof": [2],
+      "react": [
+        "Useless? No, no. Look how his hands shake. He cares a LOT.",
+        "Sleepy? If paper made people sleepy, no one would ever graduate."
+      ]
+    }]
+  },
+  "c2_p3": {
+    "kind": "proof", "speaker": "ngat", "passage_from": "tutor_cards",
+    "rounds": [{
+      "question": "What did Juan's old tutor believe about him?",
+      "answers": [
+        "He can read well when no one rushes him",
+        "He should practice reading faster",
+        "He should stop asking questions"
+      ],
+      "proof": [2, 1],
+      "react": [
+        "Faster? The card says 'walang madalian'. That is the opposite of a race.",
+        "But her next goal was to teach him to ASK! I like this T. person."
+      ]
+    }]
+  },
+  "c2_conf": {
+    "kind": "confrontation", "speaker": "ramil",
+    "rounds": [
+      {
+        "speaker": "ramil",
+        "claim": "He got a zero because he did not study. The quiz was clear.",
+        "question": "What shows that Juan did study?",
+        "passage": [
+          "Item 2: Correct. Item 4: Correct. Item 6: Correct.",
+          "Item 8: Correct. Item 10: Correct.",
+          "Remark: ZERO. Answered the odd-numbered items too."
+        ],
+        "answers": [
+          "Every item he was asked to answer is correct",
+          "He answered more items than his classmates",
+          "The remark says he studied"
+        ],
+        "proof": [0, 1],
+        "react": [
+          "More answers do not mean more studying. Otherwise I would grade by weight.",
+          "My remark says no such thing. I have never written anything that kind."
+        ]
+      },
+      {
+        "speaker": "ramil",
+        "claim": "Then he was careless. If he was confused, he could have asked.",
+        "question": "Why didn't Juan ask?",
+        "passage": [
+          "Juan: Last month po, nagtanong ako kung ano ang 'justify'.",
+          "Juan: Sabi n'yo po, 'It is in the instructions.' Tumawa ang klase.",
+          "Juan: So now I just guess quietly."
+        ],
+        "answers": [
+          "The last time he asked, he was laughed at",
+          "He did not want to pass the quiz",
+          "He already knew what 'justify' means"
+        ],
+        "proof": [1],
+        "react": [
+          "Not want to pass? He is here on his day off. Even I am not here on my day off.",
+          "If he knew, why would he ask? Basahin mo ulit ang una niyang sinabi."
+        ]
+      }
+    ]
+  },
+
+  "c3_p1": {
+    "kind": "proof", "speaker": "ngat", "passage_from": "library_plan", "long": true,
+    "rounds": [{
+      "question": "What will the library really become?",
+      "answers": [
+        "A storage room for event equipment",
+        "A brighter library with more books",
+        "A new office for the Student Council"
+      ],
+      "proof": [3],
+      "react": [
+        "More books? Line 3 is sending the books on a trip. With no return ticket.",
+        "An office? No. Even the council cannot sit on that many chairs."
+      ]
+    }]
+  },
+  "c3_conf": {
+    "kind": "confrontation", "speaker": "angelo",
+    "rounds": [
+      {
+        "speaker": "angelo",
+        "claim": "Relax, everyone. It is only a clean-up. 'Cleaner, brighter, more open!'",
+        "question": "Which part shows it is more than a clean-up?",
+        "passage": [
+          "1. The Refresh will make the library cleaner, brighter and more open!",
+          "4. *After the Refresh, the space will store monobloc chairs and tarpaulins.",
+          "5. *Reading areas will be provided when space permits."
+        ],
+        "answers": [
+          "The room will be used to store equipment afterward",
+          "The lights will be replaced",
+          "Students will do the cleaning"
+        ],
+        "proof": [1],
+        "react": [
+          "Lights? I would LOVE new lights. That is not in the budget either.",
+          "Nobody said that. Although... no. Focus."
+        ]
+      },
+      {
+        "speaker": "angelo",
+        "claim": "The books are safe! They are only being relocated. They will be back.",
+        "question": "What does the plan say about the books coming back?",
+        "passage": [
+          "3. Old books will be 'relocated for their safety'. (No return date.)",
+          "7. *Relocation site: to be announced.",
+          "8. *Boxes: approved. Shelves at the new site: not included."
+        ],
+        "answers": [
+          "There is no date for their return",
+          "They come back after the event",
+          "They will be given to the students"
+        ],
+        "proof": [0],
+        "react": [
+          "After the... I am looking for that line too. I am sure I saw it. Did I?",
+          "Given away? Now you are making me nervous."
+        ]
+      },
+      {
+        "speaker": "angelo",
+        "claim": "But 312 students signed! That means they all agreed.",
+        "question": "What does a signature on page 1 really mean?",
+        "passage": [
+          "Page 1: SIGN HERE TO SUPPORT A BETTER LIBRARY! Free stickers!",
+          "2. All students are invited to support the Refresh by signing page 1.",
+          "6. *A signature on page 1 means 'received a copy', not 'agreed'."
+        ],
+        "answers": [
+          "They received a copy, not that they agreed",
+          "They want the library to be storage",
+          "They promised to help carry the chairs"
+        ],
+        "proof": [2],
+        "react": [
+          "They could not want that. They... did not know about that. Oh.",
+          "I signed too. I am NOT carrying chairs."
+        ]
+      }
+    ]
+  },
+
+  "c4_p1": {
+    "kind": "proof", "speaker": "hairodin", "passage_from": "logbook",
+    "rounds": [{
+      "question": "What happened when Tala asked to talk?",
+      "answers": [
+        "The office wrote it down but never talked to her",
+        "The office talked to her right away",
+        "The office was closed that day"
+      ],
+      "proof": [0, 1],
+      "react": [
+        "I wish. 'Right away' was for the aircon.",
+        "Bukas ang office. I was the one holding the logbook."
+      ]
+    }]
+  },
+  "c4_p2": {
+    "kind": "proof", "speaker": "hairodin", "passage_from": "tala_letter", "long": true,
+    "rounds": [{
+      "question": "This was filed as a thank-you letter. What is it really?",
+      "answers": [
+        "A shy request for someone to talk to",
+        "A request for more chairs",
+        "A goodbye because she is changing schools"
+      ],
+      "proof": [4],
+      "react": [
+        "The chairs are not the point. I sat in one of them. I should know.",
+        "She never says she is leaving. Look for the line where she asks for something."
+      ]
+    }]
+  },
+  "c4_p3": {
+    "kind": "proof", "speaker": "hairodin",
+    "passage": [
+      "The holes in the letter are not torn. The edges have tiny, even bite marks.",
+      "The crumbs under the desk are shaped like letters: an L, an O, half of an N.",
+      "The trail of crumbs goes out the door, at the height of a very small creature.",
+      "The ink on the crumbs is a year old."
+    ],
+    "rounds": [{
+      "question": "What happened to the missing words?",
+      "answers": [
+        "Something small ate them, a year ago",
+        "Ma'am Dalisay erased them",
+        "The rain washed them away"
+      ],
+      "proof": [0, 2],
+      "react": [
+        "An eraser does not have teeth. At least, not the ones in our cabinet.",
+        "Rain does not bite. ...Usually."
+      ]
+    }]
+  },
+  "c4_conf": {
+    "kind": "confrontation", "speaker": "dalisay", "long": true,
+    "rounds": [
+      {
+        "speaker": "dalisay",
+        "claim": "She wrote to thank me. It says so in the very first line.",
+        "question": "Which part shows the letter is about something else?",
+        "passage": [
+          "Dear Ma'am, salamat po sa lahat.",
+          "I set out six chairs every Friday and put back five.",
+          "I keep saying I'm only tired. It is not only tired.",
+          "- Tala"
+        ],
+        "answers": [
+          "She admits that something heavier is going on",
+          "She complains that the chairs are heavy",
+          "She says thank you a second time"
+        ],
+        "proof": [2],
+        "react": [
+          "The chairs are plastic. Even I can lift them. No, it is something else.",
+          "A second time? I counted one. I have been rereading that one line all year."
+        ]
+      },
+      {
+        "speaker": "dalisay",
+        "claim": "If she needed me, she should have told me. She never asked.",
+        "question": "How do we know that Tala asked?",
+        "passage": [
+          "March 3 - Tala, Reading Club. Asked to talk. Reply: 'Noted.'",
+          "March 12 - Aircon repair. Reply: 'URGENT! Please come today!'",
+          "March 17 - Tala left a letter. Filed under: Thank-You Letters."
+        ],
+        "answers": [
+          "The logbook records her asking to talk",
+          "The aircon was repaired quickly",
+          "Hairodin asked on her behalf"
+        ],
+        "proof": [0],
+        "react": [
+          "The aircon... I answered the aircon with an exclamation point.",
+          "Hairodin was as quiet as I was. Please look at the logbook again."
+        ]
+      },
+      {
+        "speaker": "dalisay",
+        "claim": "Even so. What she needed must have been too big. I could not have fixed it.",
+        "question": "What did Tala actually ask for?",
+        "passage": [
+          "I'm okay naman po. I just go quiet a lot lately.",
+          "Pwede po ba akong ____? Kahit sandali lang.",
+          "If you are busy, okay lang po."
+        ],
+        "answers": [
+          "Only a little of someone's time",
+          "A solution to every problem",
+          "To be left alone"
+        ],
+        "proof": [1],
+        "react": [
+          "She was not asking me to fix everything, was she? Read it to me again. Slowly.",
+          "Left alone? No. We already did that. That was the mistake."
+        ]
+      }
+    ]
+  },
+
+  "c5_rebuild": {
+    "kind": "proof", "speaker": "ngat", "long": true,
+    "rounds": [
+      {
+        "question": "Which word belongs in the blank? 'It is not only tired. It is ____.'",
+        "passage": [
+          "I set out six chairs every Friday and put back five.",
+          "I just go quiet a lot lately.",
+          "I keep saying I'm only tired. It is not only tired. It is ____."
+        ],
+        "answers": ["lonely", "hungry", "sleepy"],
+        "proof": [0, 1],
+        "react": [
+          "Hungry is MY word. She is telling us about empty chairs.",
+          "Sleepy is just tired in pajamas. Look at the chairs."
+        ]
+      },
+      {
+        "question": "Which word belongs in the blank? 'Pwede po ba akong ____?'",
+        "passage": [
+          "Pwede po ba akong ____? Kahit sandali lang.",
+          "March 3 - Tala. Asked to talk. Reply: 'Noted.'",
+          "I leave the door open, para kung may dumating, hindi na kakatok."
+        ],
+        "answers": ["kausapin", "bayaran", "palitan"],
+        "proof": [1],
+        "react": [
+          "Bayaran? The club was free. Even the coffee was free.",
+          "Palitan? No one could replace her. That is why there is a hole."
+        ]
+      },
+      {
+        "question": "Which words belong in the blank? 'Pero sana ____ for the last line.'",
+        "passage": [
+          "If you are busy, okay lang po. Pero sana ____ for the last line.",
+          "Please read until the end. - T.",
+          "Our only rule: read to the end. Then ask how the writer is."
+        ],
+        "answers": ["bumalik kayo", "umalis kayo", "pumirma kayo"],
+        "proof": [1, 2],
+        "react": [
+          "Umalis? She kept a door open for a YEAR!",
+          "Everyone signs. Nobody reads. She did not want another signature."
+        ]
+      }
+    ]
+  },
+  "c5_conf": {
+    "kind": "confrontation", "speaker": "ngatbig", "long": true,
+    "rounds": [
+      {
+        "speaker": "ngatbig",
+        "claim": "I ATE HER WORDS. I AM THE REASON SHE IS GONE.",
+        "question": "Whose words does Ngat eat?",
+        "passage": [
+          "Field note: The word-eater does not hunt.",
+          "Field note: It eats only the words that readers drop.",
+          "Field note: Fed on things people needed to say, it grows."
+        ],
+        "answers": [
+          "Only the words that people had already skipped",
+          "Any word that looks delicious",
+          "Only the words written by Tala"
+        ],
+        "proof": [1],
+        "react": [
+          "THEY ALL LOOK DELICIOUS. BUT I NEVER TOOK ONE FROM A READER'S HANDS.",
+          "NOT ONLY HERS. I ALSO ATE THE TERMS AND CONDITIONS. ALL OF THEM."
+        ]
+      },
+      {
+        "speaker": "ngatbig",
+        "claim": "SHE MUST HATE ME. I SAT UNDER HER TABLE AND ATE HER HEART.",
+        "question": "How did Tala feel about the creature under her table?",
+        "passage": [
+          "May maliit na nilalang sa ilalim ng mesa. It eats the words people drop.",
+          "I leave it a few crumbs of poetry. It has very good manners.",
+          "It never says anything, but it stays. Good company, 'yon."
+        ],
+        "answers": [
+          "She was glad to have it there",
+          "She was afraid of it",
+          "She never noticed it"
+        ],
+        "proof": [2, 1],
+        "react": [
+          "AFRAID? OF THIS FACE? ...WELL. MAYBE THIS FACE. BUT I WAS SMALL.",
+          "BUT SHE FED ME. SOMEONE WAS LEAVING ME POETRY."
+        ]
+      },
+      {
+        "speaker": "ngatbig",
+        "claim": "IT IS TOO LATE. NO ONE READS TO THE END.",
+        "question": "What shows that it is not too late?",
+        "passage": [
+          "Juan read a whole page today. Slowly. He was not the last one. We waited.",
+          "Enzo and JJ bought the ingredients. After the signing.",
+          "The letter has all its words again. Someone rebuilt it at the club table."
+        ],
+        "answers": [
+          "Her letter is whole again, because someone read it",
+          "The library has new chairs",
+          "The letter was thrown away"
+        ],
+        "proof": [2],
+        "react": [
+          "NEW CHAIRS? I LIKE THE OLD ONES. THEY REMEMBER PEOPLE.",
+          "THROWN AWAY? NO. YOU ARE HOLDING IT. I CAN SMELL THE INK."
+        ]
+      }
+    ]
+  }
+}

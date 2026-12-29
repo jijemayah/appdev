@@ -1,0 +1,173 @@
+{
+  "bug_hall": {
+    "kind": "bugtong", "speaker": "isko",
+    "passage": [
+      "Araw-araw akong nakatayo rito, pero hindi ako napapagod.",
+      "I open my mouth for everyone, but I never say a word.",
+      "Kapag itinulak mo ako, papasok ka."
+    ],
+    "rounds": [{
+      "question": "Ano ako?",
+      "answers": ["A door (pinto)", "A security guard", "A vending machine"],
+      "proof": [2],
+      "react": [
+        "Guard? Ako 'yon! At napapagod ako, 'no. Masakit ang likod ko.",
+        "Itulak mo ang vending machine at hindi ka papasok. Masususpinde ka."
+      ]
+    }]
+  },
+  "bug_canteen": {
+    "kind": "bugtong", "speaker": "bing",
+    "passage": [
+      "Bilog ang mukha ko, pero wala akong mata.",
+      "I carry everyone's lunch, pero ako, hindi kumakain.",
+      "Pagkatapos ng lahat, naliligo ako."
+    ],
+    "rounds": [{
+      "question": "Ano ako?",
+      "answers": ["A plate (plato)", "A ball (bola)", "The moon (buwan)"],
+      "proof": [1],
+      "react": [
+        "Bola? Subukan mong lagyan ng sinigang ang bola, anak.",
+        "Ang buwan, naliligo? Saan? Sa lababo ko?"
+      ]
+    }]
+  },
+  "bug_class": {
+    "kind": "bugtong", "speaker": "juan",
+    "passage": [
+      "The more I work, the shorter I get.",
+      "Mali mo ang trabaho ko.",
+      "Pink ako noong bata pa. Now I am mostly crumbs."
+    ],
+    "rounds": [{
+      "question": "Ano ako?",
+      "answers": ["An eraser (pambura)", "A pencil (lapis)", "A student during finals"],
+      "proof": [1],
+      "react": [
+        "Close! Pencils get shorter too. Pero sino ang nag-aayos ng mali?",
+        "Hala. That is also true. Pero hindi 'yan ang sagot."
+      ]
+    }]
+  },
+  "bug_council": {
+    "kind": "bugtong", "speaker": "anjela",
+    "passage": [
+      "I am at the bottom of the page, and I am the smallest one there.",
+      "Everyone agrees with me. Almost no one has met me.",
+      "My star is not in the sky."
+    ],
+    "rounds": [{
+      "question": "What am I?",
+      "answers": ["The fine print", "A page number", "The council president"],
+      "proof": [1],
+      "react": [
+        "No one has ever agreed to a page number. Though I respect them.",
+        "Angelo is not that small. Please do not tell him I laughed."
+      ]
+    }]
+  },
+  "bug_faculty": {
+    "kind": "bugtong", "speaker": "hairodin",
+    "passage": [
+      "Ibinibigay ako nang libre, pero mahal ako.",
+      "You can lend me, but you can never get me back.",
+      "Kahit sandali lang, malaking bagay na."
+    ],
+    "rounds": [{
+      "question": "Ano ako?",
+      "answers": ["Time (oras)", "Money (pera)", "A book (libro)"],
+      "proof": [1],
+      "react": [
+        "Money comes back sometimes. Slowly. With excuses.",
+        "Books come back. That is what the due date is for."
+      ]
+    }]
+  },
+
+  "rev_1": {
+    "kind": "review", "speaker": "ngat",
+    "passage": [
+      "Announcement: Huwag munang pumasok sa gym. Basa pa ang sahig.",
+      "The gym will open at 1 PM, once the floor is dry.",
+      "Thank you for your patience. - Maintenance"
+    ],
+    "rounds": [{
+      "question": "REVIEW 1. Can students use the gym today?",
+      "answers": ["Yes, but only after 1 PM", "No, the gym is closed for good", "Yes, right now, but no running"],
+      "proof": [1],
+      "react": [
+        "There is a 'muna' in there! I saw it! I did not eat it!",
+        "Right now? You are now sliding into the wall. Slowly. With dignity."
+      ]
+    }]
+  },
+  "rev_2": {
+    "kind": "review", "speaker": "ngat",
+    "passage": [
+      "1. Write your name on the back of the paper, not on the front.",
+      "2. Choose only ONE question to answer.",
+      "3. Use complete sentences."
+    ],
+    "rounds": [{
+      "question": "REVIEW 2. Mia answered all three questions. Which step did she miss?",
+      "answers": ["She should have answered only one", "She should have used a pencil", "She should have written her name twice"],
+      "proof": [1],
+      "react": [
+        "Pencil? I checked every step. No pencil. I would have smelled it.",
+        "Twice? Once is enough. She is only one Mia."
+      ]
+    }]
+  },
+  "rev_3": {
+    "kind": "review", "speaker": "ngat",
+    "passage": [
+      "FREE MILK TEA for all members!",
+      "Join today and get your card in five minutes.",
+      "*Free drink is given after ten paid drinks."
+    ],
+    "rounds": [{
+      "question": "REVIEW 3. When do you really get the free milk tea?",
+      "answers": ["After buying ten drinks", "As soon as you join", "After waiting for five minutes"],
+      "proof": [2],
+      "react": [
+        "That is what the BIG letters want you to think. Look for the tiny star.",
+        "Five minutes is for the card. You cannot drink a card. I have tried."
+      ]
+    }]
+  },
+  "rev_4": {
+    "kind": "review", "speaker": "ngat",
+    "passage": [
+      "Friend: haha okay lang ako!",
+      "Friend: busy lang siguro. di rin naman ako makatulog lately",
+      "Friend: anyway kumusta ka?"
+    ],
+    "rounds": [{
+      "question": "REVIEW 4. What is worth asking your friend about?",
+      "answers": ["Why they have not been sleeping", "Why they are laughing", "Nothing, they said they are okay"],
+      "proof": [1],
+      "react": [
+        "The 'haha' is a curtain. Look behind it.",
+        "They said okay, yes. Then they said one more thing. Read one line down."
+      ]
+    }]
+  },
+  "rev_5": {
+    "kind": "review", "speaker": "ngat",
+    "passage": [
+      "I used to think reading was about finishing first.",
+      "Then someone waited for me at the end of the page.",
+      "Now I wait too."
+    ],
+    "rounds": [{
+      "question": "REVIEW 5. What changed the writer's mind about reading?",
+      "answers": ["Someone was patient with them", "They learned to read faster", "They stopped reading"],
+      "proof": [1],
+      "react": [
+        "Faster? The first line is what they USED to think.",
+        "Stopped? But they wrote this! With all the words still in it!"
+      ]
+    }]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "anjela": [
+    {"if": "ch3_done", "then": [
+      {"if": "not bug_council", "then": [
+        ["anjela", "I wrote a riddle for the minutes. No one has noticed it. You notice things."],
+        {"puzzle": "bug_council"},
+        ["anjela:happy", "Correct. I will record that as a unanimous vote."],
+        {"end": true}
+      ]},
+      ["anjela", "New policy: the fine print goes first, in the biggest font. Angelo's idea. He is very proud of it."],
+      {"end": true}
+    ]},
+    {"if": "not c3_anjela", "then": [
+      ["anjela", "You're not on the attendance sheet. Good. I need someone who isn't already nodding."],
+      ["anjela", "Anjela, council secretary. At five we vote on the 'Library Refresh'. Three hundred and twelve signatures on page 1."],
+      ["anjela:sad", "I counted the thumbprints on page 4. There was one. It was mine."],
+      {"clue": "c3_anjela"},
+      {"choice": [
+        {"text": "\"Don't stay quiet. If it worries you, it's worth reading aloud.\"", "kind": "honest", "then": [
+          ["anjela", "Okay. I'll stand up when you do. Not before. But when you do."]
+        ]},
+        {"text": "\"Maybe page 4 is just a blank page?\"", "kind": "mistake", "then": [
+          ["anjela", "I wish. Blank pages don't have asterisks. But thank you for asking instead of assuming."]
+        ]},
+        {"text": "\"You're just afraid of change. Let it go.\"", "kind": "twist", "then": [
+          ["anjela:sad", "...You have not read it yet. And you already know what I am afraid of."],
+          ["ngat:sad", "She told us what she is worried about, {name}. It was not that."]
+        ]}
+      ], "id": "t3_anjela", "ask": ["anjela:sad", "Everyone says I'm overthinking it. Should I just stay quiet?"]},
+      ["anjela", "The full plan is on the long table. Please read the small letters. Here, this will help. I have it in five moods."],
+      {"item": "highlighter"},
+      {"end": true}
+    ]},
+    {"if": "not c3_p1", "then": [
+      ["anjela", "It's on the long table. The exciting part is at the top. The important part is at the bottom."],
+      {"end": true}
+    ]},
+    ["anjela", "Storage. I knew it. I read it four times hoping it would change. Angelo is by the flag. I'm right behind you."]
+  ],
+
+  "plan_table": [
+    {"if": "not c3_anjela", "then": [
+      ["", "A glossy plan with balloons on the cover. Someone in glasses is watching to see if you will turn the page."],
+      {"end": true}
+    ]},
+    {"read": "library_plan"},
+    {"if": "not c3_p1", "then": [
+      ["ngat", "The letters get smaller as it goes down. Like they are tiptoeing."],
+      {"puzzle": "c3_p1"},
+      ["ngat:shock", "They want to put CHAIRS where the READING goes! Where would the words land? Where would I LIVE?"],
+      ["ngat", "Angelo is by the flag. He is smiling the way people smile when they have not read page 4 either."]
+    ]}
+  ],
+
+  "angelo": [
+    {"if": "ch3_done", "then": [
+      ["angelo", "I reread my own campaign speech last night. There was a line in it about 'listening'. I had skipped that one too."],
+      {"if": "ch4_done", "then": [["angelo:sad", "T. asked us for six chairs. I was in that meeting. I was the one who typed 'seen'."]]},
+      {"end": true}
+    ]},
+    {"if": "not c3_p1", "then": [
+      ["angelo:happy", "Welcome, welcome! Angelo, council president. Have you signed the Refresh? There are stickers!"],
+      ["ngat", "Do not take the sticker. Okay, you can take the sticker. But read the plan first."],
+      {"end": true}
+    ]},
+    ["angelo:happy", "Ah, the transferee! Just in time for the vote. Any questions? There are usually no questions."],
+    ["anjela", "We have three."],
+    ["angelo", "...Three?"],
+    ["ngat", "He is not a villain, {name}. He is just someone who trusted the big letters. Show him the small ones."],
+    {"puzzle": "c3_conf"},
+    ["angelo:shock", "I presented this. To everyone. With a slideshow."],
+    ["angelo:sad", "The admin sent me a template. I read the title and the first line. It said 'brighter'. I like brighter."],
+    {"choice": [
+      {"text": "\"You signed without reading all of it. So did they. Tell them that.\"", "kind": "honest", "then": [
+        ["angelo", "That is going to be a very short, very embarrassing speech. Okay. It's still the right one."]
+      ]},
+      {"text": "\"Tell them the vote is moved to next week?\"", "kind": "mistake", "then": [
+        ["angelo", "Move it? No, I think we have to stop it. But you are right that they should hear about it today."]
+      ]},
+      {"text": "\"Tell them Anjela wrote the fine print to trick you.\"", "kind": "twist", "then": [
+        ["anjela:shock", "I'm the only one who READ it!"],
+        ["angelo:sad", "...No. I won't say that. I may skim, but I don't lie. {name}, why would you?"],
+        ["ngat:sad", "I felt that one. It tasted like chalk."]
+      ]}
+    ], "id": "t3_angelo", "ask": ["angelo:sad", "Three hundred people. What do I even tell them?"]},
+    ["angelo", "Attention, everyone! The Library Refresh is withdrawn. I did not read it. You did not either. Let us all be ashamed together, tapos merienda."],
+    ["anjela:happy", "Motion to keep the library. ...All in favor? That is every hand. Actual hands."],
+    {"set": "ch3_done"},
+    {"fx": "sfx", "name": "chapter"},
+    ["anjela", "{name}, one more thing. The library's request file has a T. in it. The Faculty Room kept the rest. Ask Hairodin. He works there."],
+    ["ngat", "The Faculty Room. I do not like that place. I do not remember why."]
+  ],
+
+  "council_poster": [
+    {"read": "council_poster"},
+    {"if": "lv < 6", "then": [["ngat", "LV 6. The council even scrambles its own minutes. Efficient."]]}
+  ],
+  "page_3": [
+    ["", "Under the suggestion box, never opened: a page, folded into the shape of an envelope."],
+    {"fx": "sfx", "name": "page"},
+    {"page": "page_3"},
+    ["ngat:sad", "'They saw it. They just did not read it.' I am full and I have not eaten anything today. Is that normal?"]
+  ],
+  "sticker_box": [
+    ["", "Free stickers: I SUPPORT A BRIGHTER LIBRARY! They are glossy. They are very glossy. You begin to understand."]
+  ],
+  "council_flag": [
+    ["", "The school flag of Pamantasan ng Malulupit. The motto reads: 'Basahin Bago Pumirma.' No one has read the motto."]
+  ]
+}

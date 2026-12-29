@@ -1,0 +1,64 @@
+{
+  "finale": [
+    ["", "The microphone. The whole canteen is looking at you. Once you begin, there is no turning back."],
+    {"if": "page_count < 6", "then": [
+      ["ngat", "We do not have all of Tala's pages. There may be more behind things: the canteen, the classrooms, the council, the Faculty Room."]
+    ]},
+    {"choice": [
+      {"text": "Read Tala's letter", "then": []},
+      {"text": "Not yet", "then": [
+        ["hairodin", "Take your time. We are not going anywhere. That is the whole idea."],
+        {"end": true}
+      ]}
+    ], "ask": ["", "Begin the assembly?"]},
+    {"fx": "music", "name": "finale"},
+    ["", "You unfold the letter. All its words are there."],
+    ["", "\"Dear Ma'am, dear club, dear kahit sino. I'm okay naman po. I just go quiet a lot lately.\""],
+    ["jj", "Wait. So... okay siya?"],
+    {"choice": [
+      {"text": "\"She said 'okay' so no one would worry. The next sentence is the real one.\"", "kind": "honest", "then": [
+        ["jj:sad", "Hala. Ganyan din ako mag-'okay'."],
+        ["", "Near the back, a chair that was empty has a shadow on it."]
+      ]},
+      {"text": "\"She was okay when she wrote it, I think?\"", "kind": "mistake", "then": [
+        ["juan", "May kasunod po. 'I just go quiet a lot.' I think that part is the important one."],
+        ["", "Juan points at the line. One finger. People lean in."]
+      ]},
+      {"text": "\"She was fine. She just wanted attention.\"", "kind": "twist", "then": [
+        ["", "People nod. It is easier to nod. The lights over the last table go out."]
+      ]}
+    ], "id": "tf_okay", "ask": ["jj", "What does that line mean, {name}?"]},
+    ["", "\"I keep saying I'm only tired. It is not only tired. It is lonely. Pwede po ba akong kausapin? Kahit sandali lang.\""],
+    ["dalisay:sad", "I would like to hear that one explained. Out loud. In front of everyone."],
+    {"choice": [
+      {"text": "\"She was asking for company. A few minutes would have been enough.\"", "kind": "honest", "then": [
+        ["dalisay:sad", "A few minutes. I have them. I have them now."],
+        ["", "Hairodin moves his chair to make space. The shadow has a star hair clip."]
+      ]},
+      {"text": "\"She wanted to set an appointment with the office?\"", "kind": "mistake", "then": [
+        ["hairodin", "She tried that first. It was in the logbook. By then she only wanted someone to sit down with her."]
+      ]},
+      {"text": "\"She was demanding everybody's time.\"", "kind": "twist", "then": [
+        ["", "Someone checks a phone. Then someone else. Sir Ramil looks at his name tag as if it belongs to another person."]
+      ]}
+    ], "id": "tf_ask", "ask": ["dalisay:sad", "What was she asking for?"]},
+    ["", "\"If you are busy, okay lang po. Pero sana bumalik kayo for the last line.\""],
+    ["", "No one leaves. You read the last line."],
+    ["", "\"I want to keep the club open. I just don't want to keep it alone. - Tala\""],
+    ["ngat", "That is the end. We are at the end, {name}. I have never been here before. What does it mean?"],
+    {"choice": [
+      {"text": "\"She wants to come back. And she wants us to be there.\"", "kind": "honest", "then": [
+        ["enzo:shock", "Then what are we sitting around for? Get the CHAIRS!"]
+      ]},
+      {"text": "\"She wants someone else to run the club?\"", "kind": "mistake", "then": [
+        ["anjela", "Not instead of her. With her. 'I don't want to keep it alone.' But you're close, {name}."]
+      ]},
+      {"text": "\"She already gave up. Let her go.\"", "kind": "twist", "then": [
+        ["ngat:sad", "But it says... {name}, it says 'open'. It says..."],
+        ["", "You fold the letter. It is very light now."]
+      ]}
+    ], "id": "tf_last", "ask": ["ngat", "What does the last line mean?"]},
+    {"set": "finale_done"},
+    {"fx": "ending"}
+  ]
+}

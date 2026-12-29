@@ -1,0 +1,177 @@
+{
+  "hairodin": [
+    {"if": "ch4_done", "then": [
+      {"if": "not bug_faculty", "then": [
+        ["hairodin", "Before you go. Tala liked bugtong. I made this one for her and never got to say it."],
+        {"puzzle": "bug_faculty"},
+        ["hairodin", "Oras. Tama. I had plenty of it. I kept telling her I had none."],
+        {"end": true}
+      ]},
+      ["hairodin", "Your small friend ran to the library. It was crying ink. Please, go after it. No one should cry in an archive alone."],
+      {"end": true}
+    ]},
+    {"if": "not c4_hai", "then": [
+      ["hairodin", "You came. Thank you. I'm the student assistant here, so I file things. I'm good at putting things away."],
+      ["hairodin:sad", "There were six chairs in the Reading Club. One of them was mine."],
+      ["hairodin:sad", "Then I got busy. OJT, duty, commute. I told myself I'd explain next Friday. There were a lot of next Fridays."],
+      {"clue": "c4_hai"},
+      ["hairodin", "She left something in this office before she faded. Ask Ma'am Dalisay. She was the club's adviser."],
+      {"end": true}
+    ]},
+    {"if": "not c4_dalisay", "then": [
+      ["hairodin", "Ma'am Dalisay is at the big desk. She's kind. Pagod lang."],
+      {"end": true}
+    ]},
+    {"if": "not c4_p1", "then": [
+      ["hairodin", "The logbook is by the door. I wrote most of those entries. I haven't been able to reread them."],
+      {"end": true}
+    ]},
+    {"if": "not c4_p2", "then": [
+      ["hairodin", "Filed under 'Thank-You Letters'. That's the cabinet on the left wall. I'll stay here. I need a second."],
+      {"end": true}
+    ]},
+    {"if": "not c4_p3", "then": [
+      ["hairodin", "Those holes in the letter. There are crumbs under the small desk, too. I kept sweeping, and they kept coming back."],
+      {"end": true}
+    ]},
+    ["hairodin", "Ma'am should hear this from the letter itself. I'll stand beside you. I should have stood beside someone sooner."]
+  ],
+
+  "dalisay": [
+    {"if": "ch4_done", "then": [
+      ["dalisay", "I am writing back. I have written 'Dear Tala' eleven times. I want to get the second line right."],
+      {"end": true}
+    ]},
+    {"if": "not c4_hai", "then": [
+      ["dalisay", "Good afternoon. Noted. ...I am sorry, you have not said anything yet. Force of habit."],
+      {"end": true}
+    ]},
+    {"if": "not c4_dalisay", "then": [
+      ["dalisay", "Tala? Of course. The Reading Club. Such a cheerful girl. She was always smiling."],
+      ["dalisay:happy", "She even left me a thank-you letter. It is one of the reasons I am still teaching."],
+      {"clue": "c4_dalisay"},
+      ["dalisay", "When did I last see her? It should be in the logbook, near the door. I am sure it was... recently."],
+      {"end": true}
+    ]},
+    {"if": "not c4_p3", "then": [
+      ["dalisay", "Go ahead and look around. The letter is in the left cabinet. I know the first line by heart."],
+      {"end": true}
+    ]},
+    ["dalisay:happy", "You found my letter! Isn't it lovely? 'Salamat po sa lahat.'"],
+    ["hairodin:sad", "Ma'am. May I ask you to read past the first line?"],
+    ["ngat:sad", "{name}. I do not want to be here for this. But I also do not want to leave you. So I will stand behind your shoe."],
+    {"puzzle": "c4_conf"},
+    ["dalisay:sad", "'Kahit sandali lang.' Even just a moment. I had a moment. I had so many. I wrote 'Noted' in all of them."],
+    {"choice": [
+      {"text": "\"You missed it. But a letter can still be answered.\"", "kind": "honest", "then": [
+        ["dalisay:sad", "Yes. Yes, it can. Hairodin, some paper, please. The good paper."]
+      ]},
+      {"text": "\"Maybe the logbook got the dates wrong?\"", "kind": "mistake", "then": [
+        ["dalisay", "That is generous of you. But I recognize my own handwriting. No. I was here. I will answer her now."]
+      ]},
+      {"text": "\"She wrote it to make you feel guilty.\"", "kind": "twist", "then": [
+        ["hairodin:shock", "That is NOT what it says. {name}, you just read it with us."],
+        ["dalisay:sad", "...If I believe that, I never have to answer her. No. That is the easy reading. I have done enough of those."],
+        ["ngat:sad", "It hurts when you do that. Right here. Where the words go."]
+      ]}
+    ], "id": "t4_dalisay", "ask": ["dalisay:sad", "Was it my fault, {name}? Please tell me what the letter says. Not what is polite."]},
+    ["hairodin", "Ma'am, the holes. Words were taken out. There were bite marks, and crumbs shaped like letters."],
+    ["ngat", "Bite marks? Who would bite a..."],
+    ["ngat:shock", "..."],
+    {"fx": "shake"},
+    ["ngat:sad", "An L. An O. Half of an N. I remember that one. It was so heavy. I thought it was just a big word."],
+    ["ngat:sad", "I found it on the floor of this room. Someone had looked at it and looked away, and it fell. So I..."],
+    {"choice": [
+      {"text": "\"You ate what others dropped. You didn't know.\"", "kind": "honest", "then": [
+        ["ngat:sad", "I did not know. But I was full, and she was gone, and I never asked why both happened on the same day."]
+      ]},
+      {"text": "\"Maybe it was a different creature?\"", "kind": "mistake", "then": [
+        ["ngat:sad", "There is no other one. I have looked. I would have liked a friend."]
+      ]},
+      {"text": "\"You erased her on purpose.\"", "kind": "twist", "then": [
+        ["ngat:shock", "No! I... no. I liked her. She was... did I? Did I do that?"],
+        ["hairodin:shock", "{name}, stop. The crumbs don't say that!"]
+      ]}
+    ], "id": "t4_ngat", "ask": ["ngat:sad", "{name}. It was a cry for help, and I ate it. Did I do this to her?"]},
+    ["ngat:sad", "I have to put it back. I have to put ALL of it back. Pero ang dami. There is so much of it in me."],
+    {"fx": "shake"},
+    {"fx": "sfx", "name": "rumble"},
+    {"set": "ch4_done"},
+    ["", "Ngat runs. With every step its shadow gets bigger. Down the hall, the library door opens for the first time in a year."],
+    {"fx": "sfx", "name": "chapter"},
+    ["hairodin", "Sundan mo siya, {name}. I'll bring everyone when it's time. That's one Friday I won't miss."]
+  ],
+
+  "logbook": [
+    {"if": "not c4_dalisay", "then": [
+      ["", "The Faculty Room logbook. It is open to today: 'Student entered. Noted.'"],
+      {"end": true}
+    ]},
+    {"read": "logbook"},
+    {"if": "not c4_p1", "then": [
+      ["hairodin:sad", "Four lines. I wrote them. Go on, {name}. I'll answer for them."],
+      {"puzzle": "c4_p1"},
+      ["hairodin:sad", "'Noted.' We wrote it down so we could stop thinking about it."],
+      ["hairodin", "'Filed under: Thank-You Letters.' Left wall, the short cabinet."]
+    ]}
+  ],
+
+  "drawer": [
+    {"if": "not c4_p1", "then": [
+      ["", "A cabinet labelled THANK-YOU LETTERS. It is very full. It would be strange to open it without a reason."],
+      {"end": true}
+    ]},
+    {"if": "not c4_drawer", "then": [
+      ["", "Cards, ribbons, dried flowers. At the very bottom, one plain envelope. It was opened once, only halfway."],
+      {"clue": "c4_drawer"}
+    ]},
+    {"read": "tala_letter"},
+    {"if": "not c4_p2", "then": [
+      ["hairodin:sad", "Her handwriting. ...Someone cut words out of it. Read what's still there, {name}. That's enough to know."],
+      {"puzzle": "c4_p2"},
+      ["hairodin:sad", "She was asking for someone to talk to. And she apologized for it. In the same breath."],
+      ["ngat", "{name}, the edges of those holes. They are very... neat. Can we not look under the desk? I would like to not look under the desk."]
+    ]}
+  ],
+
+  "crumbs": [
+    {"if": "not c4_p2", "then": [
+      ["", "There are crumbs under the small desk. You could swear one of them is shaped like an L."],
+      {"end": true}
+    ]},
+    {"if": "not c4_p3", "then": [
+      ["", "You kneel. The crumbs are letters. Little black ones, bitten into pieces."],
+      {"clue": "c4_crumbs"},
+      {"puzzle": "c4_p3"},
+      ["hairodin", "A small creature. That eats words. {name}... who is that behind your shoe?"],
+      ["ngat:shock", "Who? Me? I am a pencil case."],
+      ["hairodin", "Let's bring everything to Ma'am Dalisay first."]
+    ], "else": [
+      ["", "Letter crumbs. An L, an O, half of an N."]
+    ]}
+  ],
+
+  "faculty_shelf": [
+    {"if": "library_card", "then": [
+      {"read": "faculty_book"}
+    ], "else": [
+      ["", "A marked shelf: 'OPTIONAL BOOKS. Library card, please.' Hairodin once had a spare."]
+    ]},
+    {"if": "not library_card and ch3_done", "then": [
+      ["hairodin", "Oh! I never gave you my spare card. Here. She'd want you to have it."],
+      {"item": "library_card"}
+    ]}
+  ],
+  "page_4": [
+    ["", "Behind the mirror near the coat rack, someone tucked a page at exactly eye level."],
+    {"fx": "sfx", "name": "page"},
+    {"page": "page_4"},
+    ["", "You look up. In the mirror you look like someone who is about to say something."]
+  ],
+  "aircon": [
+    ["", "The aircon. It is in perfect condition. It has been loved."]
+  ],
+  "faculty_coffee": [
+    ["", "A mug that says 'WORLD'S OKAYEST LISTENER'. The coffee inside has been cold since March."]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "glasses": {
+    "name": "Reading Glasses",
+    "uses": -1,
+    "text": "From the lost and found. Long texts give 20% more EXP while you carry them."
+  },
+  "library_card": {
+    "name": "Library Card",
+    "uses": -1,
+    "text": "Hairodin's spare. Lets you open the optional books on marked shelves."
+  },
+  "ballpen": {
+    "name": "Lucky Ballpen",
+    "uses": 3,
+    "text": "Crosses out one wrong answer. The cap has been chewed by generations."
+  },
+  "merienda": {
+    "name": "Merienda",
+    "uses": 1,
+    "text": "Banana cue from Ate Bing. After a mistake, keep the part you got right and retry at once."
+  },
+  "highlighter": {
+    "name": "Highlighter",
+    "uses": 5,
+    "text": "Marks one line worth rereading. Anjela labels hers by mood."
+  }
+}

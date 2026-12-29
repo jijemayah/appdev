@@ -1,0 +1,192 @@
+{
+  "jj": [
+    {"if": "ch5_done", "then": [
+      ["jj", "Uy, {name}! We saved you a spot in front. Enzo cooked for the whole assembly."],
+      ["jj", "And I sent the invite properly this time. Three sentences. With punctuation."],
+      {"end": true}
+    ]},
+    {"if": "ch1_done", "then": [
+      ["jj:happy", "Approved na ang budget! I sent Enzo the message, then I also said it to his face. Double delivery."],
+      {"if": "ch3_done", "then": [["jj", "Grabe 'yong library plan, 'no? I signed that. For a sticker. Ang ganda pa naman ng sticker."]]},
+      {"end": true}
+    ]},
+    {"if": "not c1_jj", "then": [
+      ["jj:sad", "Hala, sorry, ang ingay ko ba? JJ nga pala. May group chat drama lang kami."],
+      ["jj", "So I sent ONE message about our food booth. One! Tapos biglang nag-leave si Enzo. Walang goodbye. Not even a sad cat sticker."],
+      ["jj:sad", "Now he won't look at me. He's been stirring the same soup for an hour."],
+      {"clue": "c1_jj"},
+      ["ngat", "Two people, one message. Let us hear the other half. Enzo is the one glaring at the soup."]
+    ], "else": [
+      {"if": "c1_p2", "then": [
+        ["jj", "So he only saw it for two seconds? ...Eh bakit siya nag-leave? Samahan mo nga ako, {name}. Let's go to Enzo."]
+      ], "else": [
+        ["jj", "My laptop's on that table. The whole chat is there. I've read it ten times, pero sarili kong message lang ang nakikita ko."]
+      ]}
+    ]}
+  ],
+
+  "enzo": [
+    {"if": "ch5_done", "then": [
+      ["enzo:happy", "Banana cue, turon, sinigang. For the assembly. I read the recipe all the way down. There was a line 4!"],
+      {"end": true}
+    ]},
+    {"if": "ch1_done", "then": [
+      ["enzo:happy", "The booth LIVES! I am naming the special after the word that saved it. 'Muna Con Yelo.'"],
+      {"if": "not ch2_done", "then": [["enzo", "Hey, you know Juan? Sa classrooms. He could use someone who reads slowly. In a good way."]]},
+      {"end": true}
+    ]},
+    {"if": "not c1_jj", "then": [
+      ["enzo:sad", "Not now, my friend. I am in mourning. This soup is the only one who understands me."],
+      ["ngat", "Maybe start with the loud one near the door. JJ."],
+      {"end": true}
+    ]},
+    {"if": "not c1_enzo", "then": [
+      ["enzo:sad", "You came from JJ? Tell him my booth had dreams. It had a menu. It had a FONT."],
+      ["enzo:sad", "Two weeks I practiced. My lola lent me the good pan. Tapos isang text lang: huwag bumili. Cancelled."],
+      {"clue": "c1_enzo"},
+      ["ngat", "Hmm. Is that what the message said? Or is that what was left of it? JJ's laptop is on the long table."],
+      {"end": true}
+    ]},
+    {"if": "not c1_p1", "then": [
+      ["enzo", "The chat is on JJ's laptop. I refuse to look. My heart is lactose intolerant."],
+      {"end": true}
+    ]},
+    {"if": "not c1_p2", "then": [
+      ["enzo", "Proof? Ask Ate Bing. She was here. She sees everything. She saw me drop a spoon in 2024."],
+      {"end": true}
+    ]},
+    ["enzo", "You brought JJ. And a laptop. This feels like a very small court."],
+    ["jj", "Pre, basahin mo naman kasi 'yong message."],
+    ["enzo:shock", "I DID read it!"],
+    ["ngat", "Okay. This is the part where it gets loud. Do not fight them, {name}. Just find the line each one skipped."],
+    {"puzzle": "c1_conf"},
+    ["enzo:shock", "...Muna. MUNA. It was right there. Second word. How did I not see it?"],
+    ["ngat:happy", "*hic* ...muna. Excuse me. Something I ate last night."],
+    ["jj:sad", "And I didn't know you practiced every night. Akala ko trip mo lang. Sorry, Zo."],
+    {"choice": [
+      {"text": "\"You both read half. It's fixed when you say the whole thing.\"", "kind": "honest", "then": [
+        ["enzo", "The whole thing. Okay. JJ, natakot ako na ayaw n'yo sa luto ko."],
+        ["jj:happy", "Pre. I ate your test batch at 2 AM. All of it. Nasa akin pa ang tupperware."]
+      ]},
+      {"text": "\"I think 'muna' means Enzo should cook first.\"", "kind": "mistake", "then": [
+        ["enzo", "Ha? Cook first, before the budget? With what, my feelings?"],
+        ["jj", "'Muna' here is 'for now', {name}. But 'first' is close! Nakakalito talaga 'yan."]
+      ]},
+      {"text": "\"JJ knew you'd be hurt. He sent it anyway.\"", "kind": "twist", "then": [
+        ["jj:shock", "Ano? Hindi ko sinabi 'yan. {name}, that's not what it says."],
+        ["enzo:sad", "...I'll still cook. But I will remember that you said that."],
+        ["ngat:sad", "That was not in any of the lines. I checked."]
+      ]}
+    ], "id": "t1_muna", "ask": ["enzo", "So, {name}, you read all of it. What really happened to us?"]},
+    {"set": "ch1_done"},
+    {"fx": "sfx", "name": "chapter"},
+    ["enzo:happy", "Group chat! Rejoined! I am changing the group name to 'READ FIRST'."],
+    ["ngat", "Did you feel that? The hallway got a little longer. The classrooms are open now."]
+  ],
+
+  "laptop": [
+    {"if": "not c1_enzo", "then": [
+      ["", "JJ's laptop. The group chat is open. It feels rude to read it before hearing both of them out."],
+      {"end": true}
+    ]},
+    {"read": "group_chat"},
+    {"if": "not c1_p1", "then": [
+      ["ngat", "Six lines. Everything they are fighting about is in here. Everything they are NOT fighting about is, too."],
+      {"puzzle": "c1_p1"},
+      ["ngat:happy", "'Muna'! Four letters. It turns 'never' into 'not yet'. Small words carry heavy bags."],
+      {"choice": [
+        {"text": "\"He asked them to wait. He never cancelled anything.\"", "kind": "honest", "then": [
+          ["ngat:happy", "That is what it says, and that is what you said. Magkapareho. I love when that happens."]
+        ]},
+        {"text": "\"Maybe he meant wait until next year?\"", "kind": "mistake", "then": [
+          ["ngat", "Look at line two. 'Bukas pa.' Tomorrow. But good, you are checking!"]
+        ]},
+        {"text": "\"He's secretly glad the booth is dead.\"", "kind": "twist", "then": [
+          ["ngat:sad", "...Where does it say that? I ate nothing there. There was nothing there to eat."]
+        ]}
+      ], "id": "t1_chat", "ask": ["ngat", "If someone asks what JJ meant, what will you tell them?"]},
+      ["ngat", "But why did Enzo miss it? Someone must have been watching. Someone with soup."]
+    ]}
+  ],
+
+  "bing": [
+    {"if": "ch5_done", "then": [
+      ["bing:happy", "Lahat libre ngayon. Pagkain muna, tapos pakikinig. O sabay. Kaya n'yo 'yan."],
+      {"end": true}
+    ]},
+    {"if": "not c1_p1", "then": [
+      ["bing", "Bagong mukha! Kumain ka na ba? 'Yan lang ang tanong ko lagi. Lahat ng sagot, tinatanggap ko."],
+      ["bing", "'Yong dalawang 'yon, kanina pa ganyan. Alamin mo muna ang pinag-aawayan nila."],
+      {"end": true}
+    ]},
+    {"if": "not c1_p2", "then": [
+      ["bing", "Si Enzo kagabi? Ay, nakita ko lahat. Nakita ko rin na hindi mo pa nauubos ang tubig mo."],
+      {"clue": "c1_bing"},
+      {"puzzle": "c1_p2"},
+      ["bing:happy", "Ganyan ang tao 'pag maraming bitbit. The hands are full, so the eyes are fast."],
+      ["ngat", "We have everything. Go to Enzo. JJ will follow. He is pretending not to listen."],
+      {"end": true}
+    ]},
+    {"if": "not merienda", "then": [
+      ["bing", "O, ito. Banana cue. Bayad na 'yan. You listened to an old woman until the end of her story."],
+      {"item": "merienda"}
+    ]},
+    {"if": "not bug_canteen", "then": [
+      ["bing", "Habang nandito ka, bugtong muna. Libre ang tanong. Ang mali, libre rin."],
+      {"puzzle": "bug_canteen"},
+      ["bing:happy", "Plato! Tama. At dahil diyan, ikaw ang maghuhugas. Biro lang. ...Unless?"],
+      {"end": true}
+    ]},
+    {"if": "ch2_done", "then": [
+      ["bing:sad", "Tala? 'Yong laging dalawa ang binibiling kape. 'Para sa darating,' sabi niya. Akala ko may kasama siya."],
+      {"end": true}
+    ]},
+    ["bing", "Kumain ka na ba? Still the only question."]
+  ],
+
+  "canteen_poster": [
+    {"read": "canteen_poster"},
+    {"if": "lv < 2", "then": [["ngat", "LV 2 and this will hold still for you."]]}
+  ],
+  "page_1": [
+    ["", "A folded page is stuck behind the drink cooler, dry and careful, as if someone wanted it to be found by a person who looks behind things."],
+    {"fx": "sfx", "name": "page"},
+    {"page": "page_1"},
+    ["ngat", "'Pero ang tahimik.' I was here that day, I think. Everyone skipped the punchline. It was delicious. I did not know it was sad."]
+  ],
+  "cat": [
+    ["", "Her name is Extra Rice. She was not extra. She was exactly the right amount."],
+    {"choice": [
+      {"text": "Pet the cat", "then": [
+        {"fx": "sfx", "name": "pop"},
+        ["", "Extra Rice reads your whole face, slowly, and approves of the ending."]
+      ]},
+      {"text": "Respect the cat"}
+    ]}
+  ],
+  "canteen_stove": [
+    ["", "Sinigang. The steam fogs your vision. The pot has a label: 'HUWAG MUNANG TIKMAN.' There is that word again."]
+  ],
+  "canteen_table": [
+    ["", "Someone carved 'JJ + ENZO + BOOTH = 4EVER' under the edge. The 4 was carved very seriously."]
+  ],
+
+  "mic": [
+    {"if": "not ch5_done", "then": [
+      ["", "A microphone stand. The tape on it says: 'For announcements. Please make sure someone is listening.'"],
+      {"end": true}
+    ]},
+    {"goto": "finale"}
+  ],
+
+  "fin_juan": [["juan", "I'm holding the program. I read it. Lahat. Tapos binasa ko ulit, kasi ang saya pala."],
+    {"if": "not bug_class", "then": [["juan", "Habang naghihintay, may bugtong ako! I wrote it slowly."], {"puzzle": "bug_class"}]}],
+  "fin_anjela": [["anjela", "I made copies of the letter. Single page, normal font, no asterisks."],
+    {"if": "not bug_council", "then": [["anjela", "We have two minutes. I wrote a riddle for the minutes."], {"puzzle": "bug_council"}]}],
+  "fin_angelo": [["angelo", "I asked everyone to put their phones away. I said please. I also said why."]],
+  "fin_hairodin": [["hairodin", "There's an empty chair beside me. I am keeping it empty on purpose. Basahin mo na, {name}. When you are ready."],
+    {"if": "not library_card", "then": [["hairodin", "Ah, and my spare library card. I kept forgetting to give it to you."], {"item": "library_card"}]},
+    {"if": "not bug_faculty", "then": [["hairodin", "Tala liked bugtong. I made this one for her."], {"puzzle": "bug_faculty"}]}],
+  "fin_ramil": [["ramil", "I have cancelled my 4 PM quiz. Do not make this a habit. ...Actually, do."]],
+  "fin_dalisay": [["dalisay", "I brought my reply. It is three pages long, and the word 'noted' does not appear once."]]
+}
